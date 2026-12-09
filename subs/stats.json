@@ -1,25 +1,27 @@
 {
-  "updated_at": "2026-12-09T14:46:02+00:00",
+  "updated_at": "2026-12-09T15:15:00+00:00",
   "date": "20261209",
-  "test_method": "mihomo-egress",
+  "test_method": "mihomo-egress-cn",
+  "tested_from": "eurekaserver (China, user server)",
   "sources": {
-    "https://v2clash.blog/Link/20261209-v2ray.txt": 0,
-    "https://v2clash.blog/Link/20261208-v2ray.txt": 0,
-    "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/verified.txt": 376,
-    "https://raw.githubusercontent.com/iboxz/free-v2ray-collector/main/main/mix.txt": 353,
-    "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/best.txt": 500
+    "free18/v2ray c.yaml": 185,
+    "oversizexl/FreeSubsCheck mihomo.yaml": 90,
+    "hoooou/my_yml + freefq/free": 41
   },
-  "fetched_total": 1229,
-  "deduped": 1163,
-  "reachable": 46,
-  "tcp_reachable": 582,
-  "egress_reachable": 46,
-  "kept": 46,
-  "skipped_unsupported_proto": 2,
-  "fastest_ms": 45,
+  "fetched_total": 316,
+  "deduped": 316,
+  "tcp_reachable": 138,
+  "egress_reachable": 55,
+  "reachable": 55,
+  "kept": 55,
+  "skipped_unsupported_proto": 0,
+  "fastest_ms": 743,
   "by_proto": {
-    "ss": 10,
-    "vless": 24,
-    "vmess": 12
-  }
+    "ss": 14,
+    "vless": 21,
+    "http": 17,
+    "trojan": 1,
+    "vmess": 2
+  },
+  "note": "All nodes verified by real Mihomo egress test from China. Delays are slow (0.7-5.9s); free nodes are for light use only."
 }
