@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T13:23:53+00:00",
+  "updated_at": "2026-12-09T14:39:13+00:00",
   "date": "20261209",
   "test_method": "tcp+tls-handshake",
   "sources": {
@@ -11,13 +11,15 @@
   },
   "fetched_total": 1229,
   "deduped": 1163,
-  "reachable": 580,
+  "reachable": 584,
+  "tcp_reachable": 584,
+  "egress_reachable": null,
   "kept": 100,
   "skipped_unsupported_proto": 2,
-  "fastest_ms": 5,
+  "fastest_ms": 6,
   "by_proto": {
-    "trojan": 18,
+    "trojan": 17,
     "vless": 78,
-    "vmess": 4
+    "vmess": 5
   }
 }
