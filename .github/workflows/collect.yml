@@ -17,7 +17,13 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install pyyaml requests
-      - run: python3 tools/collect.py
+      - name: Download Mihomo
+        run: |
+          curl -sL --max-time 120 -o /tmp/mihomo.gz https://github.com/MetaCubeX/mihomo/releases/download/v1.19.29/mihomo-linux-amd64-v1.19.29.gz
+          gzip -dc /tmp/mihomo.gz > /tmp/mihomo
+          chmod +x /tmp/mihomo
+          /tmp/mihomo -v
+      - run: MIHOMO_BIN=/tmp/mihomo python3 tools/collect.py
       - name: Commit updated subscription
         run: |
           git config user.name "github-actions[bot]"
