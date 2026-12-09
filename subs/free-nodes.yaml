@@ -1,173 +1,119 @@
 # 免费节点汇总 (自动收集+连通性测试, 每天更新)
-# 更新时间: 2026-12-09T14:39:13+00:00
-# 测试方式: tcp+tls-handshake; 连通 584/1163, 保留 100 个
+# 更新时间: 2026-12-09T14:46:02+00:00
+# 测试方式: mihomo-egress; 连通 46/1163, 保留 46 个
 proxies:
-- name: US-172.67.160.192
-  type: vless
-  server: 172.67.160.192
-  port: 2086
-  uuid: Mahanvpn-vip1
-  tls: false
-  network: ws
-  ws-opts:
-    path: /internet,?ed=2560
-    headers:
-      Host: mAhaNrEaliteAm.MaHkHan.iR.
-- name: US-172.66.156.81
-  type: vless
-  server: 172.66.156.81
-  port: 80
-  uuid: cda9ae20-f69f-4112-be95-90cdfc7a21ae
-  tls: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: websocket.network.www.speedtest.net.flutter.dev.russia.pyt.digitalcity5.xyz.skylinkserver.site.vegaskala.com.
-- name: US-172.66.156.81-2
-  type: vless
-  server: 172.66.156.81
-  port: 80
-  uuid: 57f56a3c-0e10-4fb2-ad70-3db23a572b0f
-  tls: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: websocket.network.www.speedtest.net.flutter.dev.russia.python.vegaskala.com.Shahin.vegaskala.com.fdf.vegaskala.com.vegafod.com.
-- name: CA-151.101.3.8
-  type: vless
-  server: 151.101.3.8
-  port: 80
-  uuid: qeshmserver
-  tls: false
-  network: xhttp
-- name: US-172.67.65.158
-  type: vless
-  server: 172.67.65.158
-  port: 8880
-  uuid: e9979910-79d1-4621-a93c-b2a579c44ba7
-  tls: false
-  network: ws
-  ws-opts:
-    path: /Etb1L6YUdZFZuTOr?ed=2560
-    headers:
-      Host: VngSuPpLY.IP-DdnS.com
-- name: US-8.47.69.4
-  type: vless
-  server: 8.47.69.4
-  port: 8080
-  uuid: f9a8a2ae-6daa-4437-a383-db49833992d4
-  tls: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: ewedwdewed.farcadezero.ir
-- name: CA-188.114.97.6-5
-  type: vless
-  server: 188.114.97.6
-  port: 443
-  uuid: b2f6aa3a-2550-4a1c-b2c0-1c94b1207217
-  tls: false
-  network: tcp
-- name: US-104.17.147.22-3
+- name: vistav2ray-کانال-ما
   type: vmess
-  server: www.speedtest.net
-  port: 2052
-  uuid: a06f0f04-d32d-4c39-a0dc-f1fe2cfc67c8
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: etc.tellss.ir
-- name: GB-102.177.189.29
-  type: vless
-  server: 102.177.189.29
-  port: 8880
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  tls: false
-  network: ws
-  ws-opts:
-    path: /TelegramU0001F1E8U0001F1F3
-    headers:
-      Host: hk.laoyoutiao.link
-- name: US-104.17.148.22-3
-  type: vless
-  server: www.speedtest.net
-  port: 2095
-  uuid: 17c45b20-9128-4eaf-a444-15a394f7e77c
-  tls: false
-  network: httpupgrade
-- name: US-104.17.147.22-2
-  type: vless
-  server: www.speedtest.net
-  port: 2095
-  uuid: 1ebae49b-f302-4301-b67d-d1d67f4e5666
-  tls: false
-  network: httpupgrade
-- name: US_6_-Surfboardv2ray-2
-  type: vmess
-  server: 84.17.41.2
+  server: 169.197.142.22
   port: 18000
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
   cipher: auto
   tls: false
   network: tcp
-- name: ES-185.18.250.67
+- name: VLESS-213ms-012
   type: vless
-  server: 185.18.250.67
-  port: 8080
-  uuid: 4d263c1a-fbb9-4946-a639-1de531120cde
-  tls: false
-  network: xhttp
-- name: VLESS-67ms-002
-  type: vless
-  server: 15.204.97.219
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  server: 23.106.155.178
+  port: 802
+  uuid: 59ded0dc-106a-4c00-aef8-1d7a6ffb931c
+  tls: true
+  network: ws
+  servername: mymi.zhmajcl.dpdns.org
+  ws-opts:
+    path: /?mode=auto&direct&proxyip=kr.pelabetty.dpdns.org:50000&s5=iKWYjsymBc:vQGCDqyuLh@dj.757705.xyz:38381
+    headers:
+      Host: mymi.zhmajcl.dpdns.org
+- name: US_7_-Surfboardv2ray
+  type: vmess
+  server: 38.143.66.142
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: tcp
+  servername: xmfhlpy.com
+- name: vistav2ray-کانال-ما-2
+  type: vmess
+  server: 67.220.95.3
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
   tls: false
   network: tcp
-  servername: fuck.rkn
-  flow: xtls-rprx-vision
-- name: VLESS-70ms-003
-  type: vless
-  server: 15.204.97.216
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+- name: IE-40.112.65.152
+  type: ss
+  server: 40.112.65.152
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: xkGgYccTJ8ngwNAg
+- name: GB-94.156.250.148
+  type: ss
+  server: 94.156.250.148
+  port: 7001
+  cipher: aes-256-gcm
+  password: RexnBgU7EV5ADxG
+- name: GB-198.244.201.129
+  type: ss
+  server: 198.244.201.129
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: DE-8.209.96.89
+  type: ss
+  server: 8.209.96.89
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: DE-8.220.83.236
+  type: ss
+  server: 8.220.83.236
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: GB-141.98.101.178
+  type: ss
+  server: 141.98.101.178
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+- name: DE-8.220.83.202
+  type: ss
+  server: 8.220.83.202
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: FR-23.162.152.245
+  type: ss
+  server: 23.162.152.245
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: ySGkGhr2sKHV
+- name: DE-8.209.81.101
+  type: ss
+  server: 8.209.81.101
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: DE-8.211.38.164
+  type: ss
+  server: 8.211.38.164
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: FarazV2ray-2
+  type: vmess
+  server: 38.110.1.246
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
   tls: false
   network: tcp
-  servername: fuck.rkn
-  flow: xtls-rprx-vision
-- name: US-104.24.197.20
+- name: VLESS-3261ms-318
   type: vless
-  server: cdnjs.com
-  port: 8880
-  uuid: e0f52d31-566b-437d-9961-1865e38d10fb
-  tls: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: up.sourceforge.sbs
-- name: US-104.17.147.22
-  type: vless
-  server: www.speedtest.net
-  port: 2052
-  uuid: DIGIV2RAY
-  tls: false
-  network: ws
-  ws-opts:
-    path: /tm-Digiv2-__teldIGIv2__-DIGiv
-    headers:
-      Host: www.speedtest.net.ftp.debian.org.www.digikala.com.cloudflare.com.farsr0id.ir.
-- name: VLESS-697ms-127
-  type: vless
-  server: 104.17.50.227
+  server: 104.18.37.127
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   tls: true
@@ -177,285 +123,19 @@ proxies:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
-- name: VLESS-2299ms-295
-  type: vless
-  server: 188.114.97.6
+- name: US-204.28.128.85
+  type: vmess
+  server: 204.28.128.85
   port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  uuid: ee716238-0808-4db5-a6be-145dab475114
+  alterId: 0
+  cipher: auto
   tls: true
   network: ws
-  servername: jp3.yohototo.top
   ws-opts:
-    path: /tyxyws
+    path: /linkvws
     headers:
-      Host: jp3.yohototo.top
-- name: VLESS-2325ms-297
-  type: vless
-  server: 104.24.0.1
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  tls: true
-  network: ws
-  servername: jp3.yohototo.top
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: VLESS-3476ms-327
-  type: vless
-  server: 104.24.9.103
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  tls: true
-  network: ws
-  servername: site.check-looks.space
-  ws-opts:
-    path: /
-    headers:
-      Host: site.check-looks.space
-- name: US-199.232.78.159
-  type: trojan
-  server: 199.232.78.159
-  port: 443
-  password: jcTG9WSWMJAmR4rv10xpww
-  tls: true
-  sni: cdn.akamai.steamstatic.com
-- name: US-104.20.0.89
-  type: vless
-  server: 104.20.0.89
-  port: 2053
-  uuid: 5f4e9bd0-4c9a-416b-92c3-ca43174728de
-  tls: true
-  network: ws
-  servername: farsnewsir.pages.dev
-  ws-opts:
-    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
-    headers:
-      Host: farsnewsir.pages.dev
-- name: US-146.75.59.186
-  type: vless
-  server: 146.75.59.186
-  port: 443
-  uuid: 8d2cbffd-43d0-458d-906b-7c54b7b51f38
-  tls: true
-  network: ws
-  servername: cdn.akamai.steamstatic.com
-  ws-opts:
-    path: /?Telegram—@pirozi_ArGaP—@pirozi_ArGaP—@pirozi_ArGaP—@pirozi_ArGaP
-    headers:
-      Host: ukoijji.global.ssl.fastly.net
-- name: VLESS-1304ms-250
-  type: vless
-  server: 104.21.0.87
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  tls: true
-  network: ws
-  servername: jp3.yohototo.top
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: VLESS-2269ms-293
-  type: vless
-  server: 104.16.10.84
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  tls: true
-  network: ws
-  servername: jp3.yohototo.top
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: VLESS-3094ms-315
-  type: vless
-  server: 104.17.145.43
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  tls: true
-  network: ws
-  servername: site.check-looks.space
-  ws-opts:
-    path: /
-    headers:
-      Host: site.check-looks.space
-- name: VLESS-3598ms-330
-  type: vless
-  server: 172.64.150.205
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  tls: true
-  network: ws
-  servername: site.check-looks.space
-  ws-opts:
-    path: /
-    headers:
-      Host: site.check-looks.space
-- name: VLESS-3822ms-334
-  type: vless
-  server: 172.64.150.13
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  tls: true
-  network: ws
-  servername: site.check-looks.space
-  ws-opts:
-    path: /
-    headers:
-      Host: site.check-looks.space
-- name: VLESS-3882ms-336
-  type: vless
-  server: 162.159.152.118
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  tls: true
-  network: ws
-  servername: site.check-looks.space
-  ws-opts:
-    path: /
-    headers:
-      Host: site.check-looks.space
-- name: VLESS-4049ms-342
-  type: vless
-  server: 104.17.3.81
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  tls: true
-  network: ws
-  servername: site.check-looks.space
-  ws-opts:
-    path: /
-    headers:
-      Host: site.check-looks.space
-- name: VLESS-4571ms-347
-  type: vless
-  server: 188.114.98.0
-  port: 443
-  uuid: 4c687ae5-3a56-4269-950c-ea7306db566d
-  tls: true
-  network: xhttp
-  servername: nevra.netvia.ir
-- name: VLESS-5669ms-358
-  type: vless
-  server: 104.18.13.178
-  port: 443
-  uuid: 326145ce-3a76-410d-9c40-6b1e0efcc3e8
-  tls: true
-  network: ws
-  servername: kfz.enzonic.dev
-  ws-opts:
-    path: /
-    headers: {}
-- name: VLESS-7146ms-365
-  type: vless
-  server: 172.67.146.30
-  port: 443
-  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
-  tls: true
-  network: httpupgrade
-  servername: 3.66-02.kdns.fr
-- name: US-172.66.47.175
-  type: vless
-  server: 172.66.47.175
-  port: 2083
-  uuid: 4d794980-54c0-4fcb-8def-c2beaecadbad
-  tls: true
-  network: ws
-  servername: azadnet05.pages.dev
-  ws-opts:
-    path: /lZU7WqWIDqC1jRn6?ed=2560
-    headers:
-      Host: azadnet05.pages.dev
-- name: US-172.64.149.54
-  type: vless
-  server: 172.64.149.54
-  port: 443
-  uuid: 7d12caa2-43e0-45d2-8636-08b342615c7b
-  tls: true
-  network: ws
-  servername: clod.pedramhost.shop
-  ws-opts:
-    path: /
-    headers: {}
-- name: US-104.17.148.22
-  type: vless
-  server: www.speedtest.net
-  port: 443
-  uuid: mahanvpn-mahanvpn
-  tls: true
-  network: ws
-  servername: mAhaNrEaliteAm.MaHkHan.iR
-  ws-opts:
-    path: /?ed=2560
-    headers:
-      Host: mAhaNrEaliteAm.MaHkHan.iR
-- name: US-199.232.237.79
-  type: vless
-  server: 199.232.237.79
-  port: 443
-  uuid: eb423e4e-d09c-4e28-b074-e30f090cfcc6
-  tls: true
-  network: ws
-  servername: turboo-server-fastly.com
-  ws-opts:
-    path: /
-    headers:
-      Host: turboo-server-fastly.com
-- name: US-104.20.6.134
-  type: vless
-  server: 104.20.6.134
-  port: 2096
-  uuid: ad356e93-cc14-417d-9f4e-32376d03f5b7
-  tls: true
-  network: ws
-  servername: 4dcb0d80784f3081.hozheen.ir
-  ws-opts:
-    path: /ws
-    headers:
-      Host: newgen14.hozheen.ir
-- name: trojan-188.114.96.0-443
-  type: trojan
-  server: 188.114.96.0
-  port: 443
-  password: auto
-  tls: true
-  sni: trojanfree-76s.pages.dev
-- name: VLESS-1775ms-274
-  type: vless
-  server: 104.18.153.10
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  tls: true
-  network: ws
-  servername: jp3.yohototo.top
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: VLESS-2046ms-288
-  type: vless
-  server: 8.6.112.0
-  port: 443
-  uuid: 2e52995e-daf9-55cf-8040-117616f60ef5
-  tls: true
-  network: ws
-  servername: pl1.v2less.site
-  ws-opts:
-    path: /vless
-    headers: {}
-- name: VLESS-3974ms-340
-  type: vless
-  server: 104.17.145.145
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  tls: true
-  network: ws
-  servername: site.check-looks.space
-  ws-opts:
-    path: /
-    headers:
-      Host: site.check-looks.space
+      Host: avgobeat.org
 - name: VLESS-6460ms-360
   type: vless
   server: 104.16.10.234
@@ -480,33 +160,9 @@ proxies:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
-- name: VLESS-12468ms-374
+- name: VLESS-1556ms-265
   type: vless
-  server: 188.114.98.0
-  port: 443
-  uuid: b19c62cc-f2c2-4895-aee1-978a0f58f8c8
-  tls: true
-  network: ws
-  servername: matrix.phonicsindia.mobi
-  ws-opts:
-    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
-    headers:
-      Host: matrix.phonicsindia.mobi
-- name: CA-188.114.98.0
-  type: vless
-  server: 188.114.98.0
-  port: 443
-  uuid: 55b3fd10-3658-40a2-8951-ec90932d1d30
-  tls: true
-  network: ws
-  servername: sinavm2.soft10.ir
-  ws-opts:
-    path: /SiNAVM-SiNAVM-SiNAVM-SiNAVM
-    headers:
-      Host: sinavm2.soft10.ir
-- name: US-104.16.10.56
-  type: vless
-  server: 104.16.10.56
+  server: 104.26.0.1
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   tls: true
@@ -516,58 +172,137 @@ proxies:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
-- name: CA-188.114.97.0
+- name: VLESS-3955ms-339
   type: vless
-  server: 188.114.97.0
+  server: 195.137.226.32
   port: 443
-  uuid: 6e16baf3-82cd-4e5e-bfea-5bd4d2253b4f
-  tls: true
-  network: ws
-  servername: tELEGRAM.prOXIe2-TEL.wOrKErS.DEV
-  ws-opts:
-    path: /eyJqdW5rIjoidXYyRXNUTXEiLCJwcm90b2NvbCI6InZsIiwibW9kZSI6InByb3h5aXAiLCJwYW5lbElQcyI6W119?ed=2560
-    headers:
-      Host: telegram.proxie2-tel.workers.dev
-- name: US-199.232.78.160
-  type: vless
-  server: 199.232.78.160
-  port: 443
-  uuid: bf9688e7-cdde-4a18-810e-1ec506326fb7
+  uuid: 4c687ae5-3a56-4269-950c-ea7306db566d
   tls: true
   network: xhttp
-  servername: Google.com
-- name: trojan-162.159.128.233-8443
-  type: trojan
-  server: 162.159.128.233
-  port: 8443
-  password: auto
-  tls: true
-  sni: e9464f45.trauma-2r4.pages.dev
-- name: trojan-162.159.138.232-8443
-  type: trojan
-  server: 162.159.138.232
-  port: 8443
-  password: auto
-  tls: true
-  sni: e9464f45.trauma-2r4.pages.dev
-- name: VLESS-147ms-007
+  servername: nevra.netvia.ir
+- name: VLESS-697ms-127
   type: vless
-  server: 38.145.220.193
+  server: 104.17.50.227
   port: 443
-  uuid: 07a4351f-f5c8-4739-b70a-f76c08c9c9a0
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  tls: true
+  network: ws
+  servername: jp3.yohototo.top
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: US_6_-Surfboardv2ray-2
+  type: vmess
+  server: 84.17.41.2
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
   tls: false
   network: tcp
-  servername: www.cloudflare.com
-  flow: xtls-rprx-vision
-- name: VLESS-171ms-009
-  type: vless
-  server: 192.255.149.219
-  port: 443
-  uuid: 9346a2f7-193d-4a9f-a64a-2386f530068e
+- name: CA_15_-Surfboardv2ray
+  type: vmess
+  server: 23.162.200.198
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
   tls: false
   network: tcp
-  servername: www.cloudflare.com
-  flow: xtls-rprx-vision
+- name: Channel-Daily_Configs
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+- name: VLESS-3476ms-327
+  type: vless
+  server: 104.24.9.103
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  tls: true
+  network: ws
+  servername: site.check-looks.space
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
+- name: VLESS-3094ms-315
+  type: vless
+  server: 104.17.145.43
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  tls: true
+  network: ws
+  servername: site.check-looks.space
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
+- name: VLESS-2325ms-297
+  type: vless
+  server: 104.24.0.1
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  tls: true
+  network: ws
+  servername: jp3.yohototo.top
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: VLESS-4049ms-342
+  type: vless
+  server: 104.17.3.81
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  tls: true
+  network: ws
+  servername: site.check-looks.space
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
+- name: VLESS-3974ms-340
+  type: vless
+  server: 104.17.145.145
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  tls: true
+  network: ws
+  servername: site.check-looks.space
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
+- name: VLESS-1775ms-274
+  type: vless
+  server: 104.18.153.10
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  tls: true
+  network: ws
+  servername: jp3.yohototo.top
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: VLESS-1304ms-250
+  type: vless
+  server: 104.21.0.87
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  tls: true
+  network: ws
+  servername: jp3.yohototo.top
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
 - name: VLESS-3297ms-321
   type: vless
   server: 172.67.74.177
@@ -580,181 +315,42 @@ proxies:
     path: /
     headers:
       Host: site.check-looks.space
-- name: VLESS-3955ms-339
+- name: VLESS-3882ms-336
   type: vless
-  server: 195.137.226.32
-  port: 443
-  uuid: 4c687ae5-3a56-4269-950c-ea7306db566d
-  tls: true
-  network: xhttp
-  servername: nevra.netvia.ir
-- name: VLESS-11443ms-373
-  type: vless
-  server: 104.18.12.178
-  port: 443
-  uuid: 326145ce-3a76-410d-9c40-6b1e0efcc3e8
-  tls: true
-  network: ws
-  servername: kfz.enzonic.dev
-  ws-opts:
-    path: /
-    headers: {}
-- name: CA-188.114.97.6
-  type: trojan
-  server: 188.114.97.6
-  port: 443
-  password: mitivpn
-  tls: true
-  sni: b5r.ir
-- name: CA-188.114.97.6-2
-  type: trojan
-  server: 188.114.97.6
-  port: 443
-  password: MiTiVPN
-  tls: true
-  sni: wwww.95r.ir
-- name: US-104.16.72.41-2
-  type: vless
-  server: 104.16.72.41
-  port: 443
-  uuid: 659a9075-d5ab-4fd2-bf34-b37043fae832
-  tls: true
-  network: ws
-  servername: nbhhh.mrcool.kdns.fr
-  ws-opts:
-    path: /proxyip
-    headers:
-      Host: nbhhh.mrcool.kdns.fr
-- name: CA-188.114.97.4
-  type: vless
-  server: 188.114.97.4
-  port: 443
-  uuid: cf39fab0-bb85-42cb-9945-2ad69d78e575
-  tls: true
-  network: ws
-  servername: rubifen.adaspoloandco.com
-  ws-opts:
-    path: /GOrbEh
-    headers:
-      Host: rubifen.adaspoloandco.com
-- name: US-199.232.78.159-2
-  type: vless
-  server: 199.232.78.159
-  port: 443
-  uuid: b813cbc9-dc15-4348-9765-b99dc76d4422
-  tls: true
-  network: ws
-  servername: default.ssl.fastly.net
-  ws-opts:
-    path: /
-    headers:
-      Host: pan1.global.ssl.fastly.net
-- name: US-104.17.72.206
-  type: vless
-  server: 104.17.72.206
-  port: 443
-  uuid: 7d12caa2-43e0-45d2-8636-08b342615c7b
-  tls: true
-  network: ws
-  servername: clod.pedramhost.shop
-  ws-opts:
-    path: /
-    headers: {}
-- name: US-104.17.148.22-2
-  type: vless
-  server: www.speedtest.net
-  port: 443
-  uuid: 38046915-6d82-4d86-8510-b5bcc569d0ea
-  tls: true
-  network: ws
-  servername: PaGes.deV
-  ws-opts:
-    path: /@Prime_Verse?ed=2560
-    headers:
-      Host: MydigiKala.pAges.dEv
-- name: US-192.200.160.14
-  type: vless
-  server: 192.200.160.14
-  port: 2053
-  uuid: 53bea386-912e-4fe3-9eff-59c2285a176c
-  tls: true
-  network: ws
-  servername: 9.neshaan.org
-  ws-opts:
-    path: /admins?ed=2560
-    headers:
-      Host: 9.neshaan.org
-- name: US-172.66.213.209
-  type: vless
-  server: 172.66.213.209
-  port: 2087
-  uuid: 089151c6-276a-4292-b8c3-b65ce1193b49
-  tls: true
-  network: ws
-  servername: testvip1.aattaash.com
-  ws-opts:
-    path: /
-    headers: {}
-- name: US-8.6.112.0-2
-  type: vless
-  server: 8.6.112.0
+  server: 162.159.152.118
   port: 2083
-  uuid: 96d9bcb0-9ad2-48be-85a2-a9ab3a005261
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
   tls: true
   network: ws
-  servername: ds1-mx-fn154-protection.iranlease.com
-  ws-opts:
-    path: /?ed=2560
-    headers:
-      Host: ds1-mx-fn154-protection.iranlease.com
-- name: US-104.21.227.134
-  type: vless
-  server: 104.21.227.134
-  port: 443
-  uuid: eeb6823c-b926-4ea2-866a-5542edd26e59
-  tls: true
-  network: ws
-  servername: t1s1.rittbo.kdns.fr
+  servername: site.check-looks.space
   ws-opts:
     path: /
     headers:
-      Host: t1s1.rittbo.kdns.fr
-- name: trojan-188.114.99.222-443
-  type: trojan
-  server: 188.114.99.222
-  port: 443
-  password: auto
-  tls: true
-- name: VLESS-668ms-110
+      Host: site.check-looks.space
+- name: VLESS-3822ms-334
   type: vless
-  server: 148.135.86.162
-  port: 10000
-  uuid: 327b1113-049e-4256-8d72-8815643dbb65
-  tls: false
-  network: tcp
-  servername: addons.mozilla.org
-  flow: xtls-rprx-vision
-- name: VLESS-1038ms-222
-  type: vless
-  server: 182.255.94.9
-  port: 443
-  uuid: c9b3f02b-3d7f-4b69-b00f-7872c9608d5b
-  tls: false
-  network: tcp
-  servername: gateway.icloud.com
-  flow: xtls-rprx-vision
-- name: VLESS-3261ms-318
-  type: vless
-  server: 104.18.37.127
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  server: 172.64.150.13
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
   tls: true
   network: ws
-  servername: jp3.yohototo.top
+  servername: site.check-looks.space
   ws-opts:
-    path: /tyxyws
+    path: /
     headers:
-      Host: jp3.yohototo.top
+      Host: site.check-looks.space
+- name: VLESS-3598ms-330
+  type: vless
+  server: 172.64.150.205
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  tls: true
+  network: ws
+  servername: site.check-looks.space
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
 - name: VLESS-4709ms-349
   type: vless
   server: 104.26.14.111
@@ -767,6 +363,18 @@ proxies:
     path: /
     headers:
       Host: site.check-looks.space
+- name: US-104.16.10.56
+  type: vless
+  server: 104.16.10.56
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  tls: true
+  network: ws
+  servername: jp3.yohototo.top
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
 - name: برای-اتصال-دائمی-جوین-شو-TelegramID-Express_freevpn-3
   type: vmess
   server: 141.193.213.20
@@ -781,81 +389,9 @@ proxies:
     path: /
     headers:
       Host: matrix.phonicsindia.mobi
-- name: CA-162.159.193.4
+- name: VLESS-2269ms-293
   type: vless
-  server: 162.159.193.4
-  port: 443
-  uuid: c635f33d-e390-4964-abac-99f1a4fc41d4
-  tls: true
-  network: ws
-  servername: api.trustpacket.ir
-  ws-opts:
-    path: /
-    headers:
-      Host: api.trustpacket.ir
-- name: US-172.64.155.209-2
-  type: vless
-  server: 172.64.155.209
-  port: 443
-  uuid: 14eccb4f-ca88-4732-b191-d8daacf63448
-  tls: true
-  network: ws
-  servername: sinavm3.soft10.ir
-  ws-opts:
-    path: /SiNAVM-SiNAVM-SiNAVM-SiNAVM
-    headers:
-      Host: sinavm3.soft10.ir
-- name: US-104.19.214.98
-  type: vless
-  server: 104.19.214.98
-  port: 2087
-  uuid: 77777777-8a3e-6666-b6d1-a9c5f0e8b3a2
-  tls: true
-  network: ws
-  servername: faxf32gkfzoxqv.fx6hsv0.ccwu.cc
-  ws-opts:
-    path: /?TELEGRAM-MARAMBASHI_MARAMBASHI?ed=512
-    headers:
-      Host: faxf32gkfzoxqv.fx6hsv0.ccwu.cc
-- name: US-199.232.78.160-2
-  type: vless
-  server: 199.232.78.160
-  port: 443
-  uuid: 891b8403-db54-43a5-83de-f10610cd60f2
-  tls: true
-  network: xhttp
-  servername: Firefox.com
-- name: US-172.67.156.121
-  type: vmess
-  server: 172.67.156.121
-  port: 443
-  uuid: e70a5b70-f63c-4450-af8b-94990cdf80c0
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  servername: www.gptcloudai.com
-  ws-opts:
-    path: /truth
-    headers:
-      Host: www.gptcloudai.com
-- name: trojan-104.20.21.251-443
-  type: trojan
-  server: 104.20.21.251
-  port: 443
-  password: auto
-  tls: true
-  sni: b96e...
-- name: trojan-104.16.127.23-443
-  type: trojan
-  server: 104.16.127.23
-  port: 443
-  password: blue2024
-  tls: true
-  sni: ha.lii2010.us.kg
-- name: VLESS-1556ms-265
-  type: vless
-  server: 104.26.0.1
+  server: 104.16.10.84
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   tls: true
@@ -865,6 +401,39 @@ proxies:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
+- name: VLESS-6885ms-363
+  type: vless
+  server: 172.67.156.147
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  tls: true
+  network: ws
+  servername: jp3.yohototo.top
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: VLESS-12468ms-374
+  type: vless
+  server: 188.114.98.0
+  port: 443
+  uuid: b19c62cc-f2c2-4895-aee1-978a0f58f8c8
+  tls: true
+  network: ws
+  servername: matrix.phonicsindia.mobi
+  ws-opts:
+    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
+    headers:
+      Host: matrix.phonicsindia.mobi
+- name: US_14_-Surfboardv2ray
+  type: vmess
+  server: 67.220.85.46
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
 - name: 240448-Telegram-t.me-SOSkeyNET
   type: vmess
   server: 141.193.213.21
@@ -879,256 +448,73 @@ proxies:
     path: /
     headers:
       Host: matrix.phonicsindia.mobi
-- name: VLESS-2937ms-311
-  type: vless
-  server: 216.167.96.231
-  port: 40410
-  uuid: 0ef50eb6-5115-4809-8092-ae42e254aa83
+- name: FarazV2ray
+  type: vmess
+  server: 38.91.107.49
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
   tls: false
   network: tcp
-  servername: explore.amd.com
-  flow: xtls-rprx-vision
-- name: US-104.19.141.3
+- name: VLESS-4571ms-347
   type: vless
-  server: 104.19.141.3
+  server: 188.114.98.0
   port: 443
-  uuid: bcce095a-9f98-4e23-a68c-8bbecb785dcd
-  tls: true
-  network: ws
-  servername: afrcloud1.c01.kr
-  ws-opts:
-    path: /213.35.100.31=47112
-    headers:
-      Host: afrcloud1.c01.kr
-- name: trojan-104.16.159.4-443
-  type: trojan
-  server: 104.16.159.4
-  port: 443
-  password: b4e8771997c94732acbc9ec4d19c2589
-  tls: true
-  sni: banglad...
-- name: trojan-104.16.144.63-443
-  type: trojan
-  server: 104.16.144.63
-  port: 443
-  password: blue2024
-  tls: true
-  sni: ta.promote.icu
-- name: trojan-104.19.184.114-443
-  type: trojan
-  server: 104.19.184.114
-  port: 443
-  password: blue2024
-  tls: true
-  sni: hb.lii2010.us.kg
-- name: trojan-188.114.96.208-443
-  type: trojan
-  server: 188.114.96.208
-  port: 443
-  password: blue2024
-  tls: true
-  sni: hb.lii2010.us...
-- name: VLESS-3389ms-324
-  type: vless
-  server: 216.167.119.75
-  port: 40410
-  uuid: 0ef50eb6-5115-4809-8092-ae42e254aa83
-  tls: false
-  network: tcp
-  servername: explore.amd.com
-  flow: xtls-rprx-vision
-- name: VLESS-4737ms-351
-  type: vless
-  server: 195.123.240.65
-  port: 443
-  uuid: ce18d0eb-5c71-41f9-96e5-1632e22456e4
-  tls: false
-  network: tcp
-  servername: www.cloudflare.com
-  flow: xtls-rprx-vision
-- name: IR-185.143.234.235
-  type: vless
-  server: 185.143.234.235
-  port: 80
-  uuid: b8799fac-622a-4142-aab2-2aa862ad35f2
-  tls: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: vixon.portab.org
-- name: trojan-104.16.154.93-443
-  type: trojan
-  server: 104.16.154.93
-  port: 443
-  password: blue2024
-  tls: true
-  sni: ha.lii2010.us.kg
-- name: trojan-104.16.160.4-443
-  type: trojan
-  server: 104.16.160.4
-  port: 443
-  password: blue2024
-  tls: true
-  sni: ta.promote.icu
-- name: trojan-104.17.142.12-443
-  type: trojan
-  server: 104.17.142.12
-  port: 443
-  password: blue2024
-  tls: true
-  sni: tb.promote.icu
-- name: trojan-104.17.16.170-443
-  type: trojan
-  server: 104.17.16.170
-  port: 443
-  password: blue2024
-  tls: true
-  sni: hb.lii2010.us.kg
-- name: CA-188.114.97.6-3
-  type: vless
-  server: 188.114.97.6
-  port: 443
-  uuid: 9f135709-60a1-4a9b-b31c-78d326d8752a
+  uuid: 4c687ae5-3a56-4269-950c-ea7306db566d
   tls: true
   network: xhttp
-  servername: www.middle.cc.cd
-- name: RS-45.130.125.76
-  type: vless
-  server: 45.130.125.76
-  port: 8443
-  uuid: b37be529-83c9-4851-a3cf-73d7d05bf308
-  tls: true
-  network: ws
-  servername: drrfddgbv.turbooserver.net.tr
-  ws-opts:
-    path: /
-    headers:
-      Host: drrfddgbv.turbooserver.net.tr
-- name: US-172.64.155.209
-  type: vless
-  server: 172.64.155.209
-  port: 8443
-  uuid: 14eccb4f-ca88-4732-b191-d8daacf63448
-  tls: true
-  network: xhttp
-  servername: sinavm3.soft10.ir
-- name: CA-188.114.97.183
-  type: vless
-  server: 188.114.97.183
-  port: 2053
-  uuid: eb568786-bb3f-4f02-a25c-7183e800a0ba
-  tls: true
-  network: ws
-  servername: nOCTYq.pAGES.DEV
-  ws-opts:
-    path: /bPJ4mgkJbA7CnY7q?ed=2560
-    headers:
-      Host: nOCTYq.pAGES.DEV
+  servername: nevra.netvia.ir
 proxy-groups:
 - name: 🚀 免费节点自动选择
   type: url-test
   proxies: &id001
-  - US-172.67.160.192
-  - US-172.66.156.81
-  - US-172.66.156.81-2
-  - CA-151.101.3.8
-  - US-172.67.65.158
-  - US-8.47.69.4
-  - CA-188.114.97.6-5
-  - US-104.17.147.22-3
-  - GB-102.177.189.29
-  - US-104.17.148.22-3
-  - US-104.17.147.22-2
-  - US_6_-Surfboardv2ray-2
-  - ES-185.18.250.67
-  - VLESS-67ms-002
-  - VLESS-70ms-003
-  - US-104.24.197.20
-  - US-104.17.147.22
-  - VLESS-697ms-127
-  - VLESS-2299ms-295
-  - VLESS-2325ms-297
-  - VLESS-3476ms-327
-  - US-199.232.78.159
-  - US-104.20.0.89
-  - US-146.75.59.186
-  - VLESS-1304ms-250
-  - VLESS-2269ms-293
-  - VLESS-3094ms-315
-  - VLESS-3598ms-330
-  - VLESS-3822ms-334
-  - VLESS-3882ms-336
-  - VLESS-4049ms-342
-  - VLESS-4571ms-347
-  - VLESS-5669ms-358
-  - VLESS-7146ms-365
-  - US-172.66.47.175
-  - US-172.64.149.54
-  - US-104.17.148.22
-  - US-199.232.237.79
-  - US-104.20.6.134
-  - trojan-188.114.96.0-443
-  - VLESS-1775ms-274
-  - VLESS-2046ms-288
-  - VLESS-3974ms-340
+  - vistav2ray-کانال-ما
+  - VLESS-213ms-012
+  - US_7_-Surfboardv2ray
+  - vistav2ray-کانال-ما-2
+  - IE-40.112.65.152
+  - GB-94.156.250.148
+  - GB-198.244.201.129
+  - DE-8.209.96.89
+  - DE-8.220.83.236
+  - GB-141.98.101.178
+  - DE-8.220.83.202
+  - FR-23.162.152.245
+  - DE-8.209.81.101
+  - DE-8.211.38.164
+  - FarazV2ray-2
+  - VLESS-3261ms-318
+  - US-204.28.128.85
   - VLESS-6460ms-360
   - VLESS-7100ms-364
-  - VLESS-12468ms-374
-  - CA-188.114.98.0
-  - US-104.16.10.56
-  - CA-188.114.97.0
-  - US-199.232.78.160
-  - trojan-162.159.128.233-8443
-  - trojan-162.159.138.232-8443
-  - VLESS-147ms-007
-  - VLESS-171ms-009
-  - VLESS-3297ms-321
-  - VLESS-3955ms-339
-  - VLESS-11443ms-373
-  - CA-188.114.97.6
-  - CA-188.114.97.6-2
-  - US-104.16.72.41-2
-  - CA-188.114.97.4
-  - US-199.232.78.159-2
-  - US-104.17.72.206
-  - US-104.17.148.22-2
-  - US-192.200.160.14
-  - US-172.66.213.209
-  - US-8.6.112.0-2
-  - US-104.21.227.134
-  - trojan-188.114.99.222-443
-  - VLESS-668ms-110
-  - VLESS-1038ms-222
-  - VLESS-3261ms-318
-  - VLESS-4709ms-349
-  - برای-اتصال-دائمی-جوین-شو-TelegramID-Express_freevpn-3
-  - CA-162.159.193.4
-  - US-172.64.155.209-2
-  - US-104.19.214.98
-  - US-199.232.78.160-2
-  - US-172.67.156.121
-  - trojan-104.20.21.251-443
-  - trojan-104.16.127.23-443
   - VLESS-1556ms-265
+  - VLESS-3955ms-339
+  - VLESS-697ms-127
+  - US_6_-Surfboardv2ray-2
+  - CA_15_-Surfboardv2ray
+  - Channel-Daily_Configs
+  - VLESS-3476ms-327
+  - VLESS-3094ms-315
+  - VLESS-2325ms-297
+  - VLESS-4049ms-342
+  - VLESS-3974ms-340
+  - VLESS-1775ms-274
+  - VLESS-1304ms-250
+  - VLESS-3297ms-321
+  - VLESS-3882ms-336
+  - VLESS-3822ms-334
+  - VLESS-3598ms-330
+  - VLESS-4709ms-349
+  - US-104.16.10.56
+  - برای-اتصال-دائمی-جوین-شو-TelegramID-Express_freevpn-3
+  - VLESS-2269ms-293
+  - VLESS-6885ms-363
+  - VLESS-12468ms-374
+  - US_14_-Surfboardv2ray
   - 240448-Telegram-t.me-SOSkeyNET
-  - VLESS-2937ms-311
-  - US-104.19.141.3
-  - trojan-104.16.159.4-443
-  - trojan-104.16.144.63-443
-  - trojan-104.19.184.114-443
-  - trojan-188.114.96.208-443
-  - VLESS-3389ms-324
-  - VLESS-4737ms-351
-  - IR-185.143.234.235
-  - trojan-104.16.154.93-443
-  - trojan-104.16.160.4-443
-  - trojan-104.17.142.12-443
-  - trojan-104.17.16.170-443
-  - CA-188.114.97.6-3
-  - RS-45.130.125.76
-  - US-172.64.155.209
-  - CA-188.114.97.183
+  - FarazV2ray
+  - VLESS-4571ms-347
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50

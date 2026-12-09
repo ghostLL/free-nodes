@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-09T14:39:13+00:00",
+  "updated_at": "2026-12-09T14:46:02+00:00",
   "date": "20261209",
-  "test_method": "tcp+tls-handshake",
+  "test_method": "mihomo-egress",
   "sources": {
     "https://v2clash.blog/Link/20261209-v2ray.txt": 0,
     "https://v2clash.blog/Link/20261208-v2ray.txt": 0,
@@ -11,15 +11,15 @@
   },
   "fetched_total": 1229,
   "deduped": 1163,
-  "reachable": 584,
-  "tcp_reachable": 584,
-  "egress_reachable": null,
-  "kept": 100,
+  "reachable": 46,
+  "tcp_reachable": 582,
+  "egress_reachable": 46,
+  "kept": 46,
   "skipped_unsupported_proto": 2,
-  "fastest_ms": 6,
+  "fastest_ms": 45,
   "by_proto": {
-    "trojan": 17,
-    "vless": 78,
-    "vmess": 5
+    "ss": 10,
+    "vless": 24,
+    "vmess": 12
   }
 }
