@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-12-09T15:15:00+00:00",
+  "updated_at": "2026-12-09T15:35:22+00:00",
   "date": "20261209",
   "test_method": "mihomo-egress-cn",
-  "tested_from": "eurekaserver (China, user server)",
+  "tested_from": "eurekaserver (China)",
   "sources": {
-    "free18/v2ray c.yaml": 185,
-    "oversizexl/FreeSubsCheck mihomo.yaml": 90,
-    "hoooou/my_yml + freefq/free": 41
+    "https://raw.githubusercontent.com/freefq/free/master/v2": 15,
+    "https://raw.githubusercontent.com/free18/v2ray/main/c.yaml": 244,
+    "https://raw.githubusercontent.com/oversizexl/FreeSubsCheck/main/mihomo.yaml": 90,
+    "https://raw.githubusercontent.com/hoooou/my_yml/main/%E4%BC%98%E9%80%89%E9%85%8D%E7%BD%AE.yaml": 257,
+    "https://raw.githubusercontent.com/free-nodes/clashfree/main/clash20261209.yml": 1
   },
-  "fetched_total": 316,
-  "deduped": 316,
-  "tcp_reachable": 138,
-  "egress_reachable": 55,
-  "reachable": 55,
-  "kept": 55,
-  "skipped_unsupported_proto": 0,
-  "fastest_ms": 743,
+  "fetched_total": 15,
+  "deduped": 380,
+  "reachable": 79,
+  "tcp_reachable": 190,
+  "egress_reachable": 79,
+  "kept": 79,
+  "skipped_unsupported_proto": 3,
+  "fastest_ms": 989,
   "by_proto": {
-    "ss": 14,
-    "vless": 21,
-    "http": 17,
-    "trojan": 1,
+    "http": 55,
+    "ss": 6,
+    "vless": 16,
     "vmess": 2
-  },
-  "note": "All nodes verified by real Mihomo egress test from China. Delays are slow (0.7-5.9s); free nodes are for light use only."
+  }
 }
