@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-09T13:03:03+00:00",
+  "updated_at": "2026-12-09T13:23:53+00:00",
   "date": "20261209",
-  "test_method": "skipped-intercept-detected",
+  "test_method": "tcp+tls-handshake",
   "sources": {
     "https://v2clash.blog/Link/20261209-v2ray.txt": 0,
     "https://v2clash.blog/Link/20261208-v2ray.txt": 0,
@@ -11,12 +11,13 @@
   },
   "fetched_total": 1229,
   "deduped": 1163,
-  "reachable": null,
+  "reachable": 580,
   "kept": 100,
   "skipped_unsupported_proto": 2,
-  "fastest_ms": null,
+  "fastest_ms": 5,
   "by_proto": {
-    "vless": 64,
-    "vmess": 36
+    "trojan": 18,
+    "vless": 78,
+    "vmess": 4
   }
 }
