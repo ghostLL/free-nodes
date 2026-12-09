@@ -215,6 +215,21 @@ def tcp_test(node):
 def sanitize_clash(proxy):
     """把解析出的 proxy 清理成 Mihomo 能校验通过的形状, 返回 None 表示丢弃."""
     p = dict(proxy)
+    # vmess 的 cipher (scy) 缺失时会是 None, Mihomo 会报 unsupported security type;
+    # 只留它支持的几种, 其余一律改 auto
+    if p.get("type") == "vmess":
+        if p.get("cipher") not in ("auto", "aes-128-gcm", "chacha20-poly1305", "none", "zero"):
+            p["cipher"] = "auto"
+        # vmess 只支持这些传输, xhttp/httpupgrade 是 VLESS 的, 直接丢弃
+        if p.get("network") not in ("tcp", "ws", "http", "h2", "grpc"):
+            return None
+    if p.get("type") == "ss":
+        if p.get("cipher") not in ("aes-128-gcm", "aes-256-gcm", "chacha20-ietf-poly1305",
+                                    "xchacha20-ietf-poly1305", "aes-128-cfb", "aes-256-cfb",
+                                    "chacha20-ietf", "xchacha20",
+                                    "2022-blake3-aes-128-gcm", "2022-blake3-aes-256-gcm",
+                                    "2022-blake3-chacha20-poly1305"):
+            return None
     net = p.get("network", "tcp")
     if net == "raw":
         p["network"] = "tcp"
@@ -265,19 +280,33 @@ def mihomo_egress_test(candidates, mihomo_bin):
     }
     cfg_path = work / "config.yaml"
     cfg_path.write_text(_yaml.safe_dump(cfg, allow_unicode=True), encoding="utf-8")
-    # 校验, 报错的 proxy 逐个剔除再试 (最多 20 个)
-    for _ in range(20):
+    # 校验, 报错的 proxy 逐个剔除再试 (最多 30 个)
+    # Mihomo 报错格式是 "proxy <序号>: <类型>: <原因>", 序号是 proxies 列表里的下标,
+    # 不是名字 - 之前按名字剔除永远剔不掉, 同一个 proxy 会反复报错.
+    for _ in range(30):
         r = subprocess.run([mihomo_bin, "-t", "-d", str(work), "-f", str(cfg_path)],
                            capture_output=True, text=True, timeout=60)
         if "test is successful" in (r.stdout + r.stderr):
             break
         err = r.stdout + r.stderr
-        m = re.search(r"proxy (?:\[)?([^\]\s,]+)", err) or re.search(r"'([^']+)'", err)
-        bad = m.group(1) if m else None
-        log(f"  出网测试: 配置校验失败, 剔除 {bad}: {err.strip()[:200]}")
-        if not bad:
-            return None
-        proxies = [p for p in proxies if p["name"] != bad]
+        log(f"  出网测试: 配置校验失败: {err.strip()[:1000]}")
+        m = re.search(r"proxy (\d+):", err)
+        if m:
+            idx = int(m.group(1))
+            # 下标可能是 0 起也可能是 1 起, 先按 0 起, 错了下一轮报错会再指过来
+            if 0 <= idx < len(proxies):
+                log(f"  出网测试: 剔除第 {idx} 个 proxy {proxies[idx]['name']}")
+                proxies.pop(idx)
+            elif 1 <= idx <= len(proxies):
+                log(f"  出网测试: 剔除第 {idx} 个 proxy {proxies[idx-1]['name']}")
+                proxies.pop(idx - 1)
+            else:
+                return None
+        else:
+            m2 = re.search(r"'([^']+)'", err)
+            if not m2:
+                return None
+            proxies = [p for p in proxies if p["name"] != m2.group(1)]
         if len(proxies) < 5:
             return None
         cfg["proxies"] = proxies
