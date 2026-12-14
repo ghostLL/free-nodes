@@ -1,7 +1,28 @@
 # 免费节点汇总 (自动收集+连通性测试, 每天更新)
-# 更新时间: 2026-12-14T11:31:31+08:00
-# 测试方式: mihomo-egress-cn; 连通 16/62, 保留 16 个
+# 更新时间: 2026-12-14T12:31:11+08:00
+# 测试方式: mihomo-egress-cn; 连通 51/188, 保留 51 个
 proxies:
+- type: http
+  server: 159.69.94.125
+  port: 443
+  tls: true
+  sni: 159.69.94.125
+  skip-cert-verify: true
+  name: 德国03-950ms-23Mbps-机房-纯净度100.0
+- type: http
+  server: 51.158.243.91
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  name: 荷兰67-992ms-31Mbps-机房-纯净度99.7
+- password: 2902c46c8493
+  port: 443
+  server: er8u54dh.df6h451rh.xin
+  skip-cert-verify: true
+  sni: px.ads.linkedin.com
+  type: anytls
+  udp: true
+  name: 台湾01-522ms-17Mbps-住宅-纯净度100.0
 - type: vless
   name: 荷兰-16
   server: 71b840t.de40.hopnode.icu
@@ -16,21 +37,69 @@ proxies:
   reality-opts:
     public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
     short-id: e572b6579ea525d4
+- port: 443
+  server: 129.153.93.183
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  name: 美国11-515ms-161Mbps-机房-纯净度100.0
+- name: RO_5-733KB-s
+  port: 9002
+  server: 193.176.84.31
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- type: http
+  server: 84.17.47.124
+  port: 9002
+  tls: true
+  sni: 84.17.47.124
+  skip-cert-verify: true
+  name: 荷兰04-674ms-23Mbps-机房-纯净度97.3
+- name: RO_2-661KB-s
+  port: 9002
+  server: 193.176.84.17
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: US_1-2.1MB-s
+  port: 9002
+  server: 138.199.35.198
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- type: http
+  server: 84.17.47.123
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+  name: 荷兰66-987ms-29Mbps-机房-纯净度97.3
 - type: vless
-  name: 爱沙尼亚
-  server: 6eceedt.tr2.safetunn.shop
+  name: 荷兰-13
+  server: 76574ct.nl8.h1clayd.click
   port: 443
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
-  flow: xtls-rprx-vision
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   udp: true
   tls: true
-  servername: 6eceedt.tr2.safetunn.shop
-  sni: 6eceedt.tr2.safetunn.shop
+  servername: 76574ct.nl8.h1clayd.click
+  sni: 76574ct.nl8.h1clayd.click
   skip-cert-verify: false
-  client-fingerprint: firefox
+  client-fingerprint: safari
   reality-opts:
-    public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
-    short-id: 35743ad235e9b7aa
+    public-key: 9zW5lTDbs9svY-lzlPp-pq0j2Sr6g031SY0E-3xSHDc
+    short-id: 2ca59bdc5121f921
+- name: RO_1-687KB-s
+  port: 9002
+  server: 193.176.84.35
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - type: vless
   name: 俄罗斯-8
   server: 80.66.79.158
@@ -46,19 +115,48 @@ proxies:
     public-key: Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24
     short-id: ec25ece1e3a2ca63
 - type: vless
-  name: 爱沙尼亚-2
-  server: 79.182.72.1
+  name: 爱沙尼亚
+  server: 6eceedt.tr2.safetunn.shop
   port: 443
-  uuid: 63752397-93b6-4508-960e-d02af372e220
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  flow: xtls-rprx-vision
   udp: true
   tls: true
-  servername: 4d4f0et.ee5.safetunn.shop
-  sni: 4d4f0et.ee5.safetunn.shop
+  servername: 6eceedt.tr2.safetunn.shop
+  sni: 6eceedt.tr2.safetunn.shop
   skip-cert-verify: false
   client-fingerprint: firefox
   reality-opts:
-    public-key: ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI
-    short-id: e8295d03424ff37a
+    public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
+    short-id: 35743ad235e9b7aa
+- port: 9002
+  server: 84.17.47.147
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  name: 荷兰14-770ms-19Mbps-机房-纯净度97.3
+- name: RO_4-1.4MB-s
+  port: 9002
+  server: 193.176.84.20
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- port: 443
+  server: 213.109.163.119
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  udp: true
+  name: 德国08-1118ms-30Mbps-机房-纯净度100.0
+- port: 19362
+  server: 51.159.225.197
+  skip-cert-verify: true
+  tls: true
+  type: http
+  name: 荷兰02-614ms-12Mbps-机房-纯净度100.0
 - type: vless
   name: 荷兰-5
   server: 8cc3e3t.us12.safetunn.shop
@@ -74,35 +172,32 @@ proxies:
   reality-opts:
     public-key: 7rABrs8l4TeQlyUefECf3FZ4nj4qoTIM8lsgKQ6UpjI
     short-id: 0fce982486ad9e62
-- type: vless
-  name: 塞舌尔-7
-  server: 196.242.10.27
+- name: RO_3-2.0MB-s
+  port: 9002
+  server: 193.176.84.25
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- password: e4b72b531a2d10900519
   port: 443
-  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
-  udp: true
+  server: 82.196.9.7
+  sni: 52c40907.acsnet.co
+  sub_tag: R002-260618
   tls: true
-  servername: 8d3887t.nl25.h1clayd.shop
-  sni: 8d3887t.nl25.h1clayd.shop
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
-    short-id: 3c32e1d148f1b29c
-- type: vless
-  name: 德国-9
-  server: 169.40.37.218
-  port: 25330
-  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
-  flow: xtls-rprx-vision
+  type: http
+  username: testuser1
   udp: true
+  name: 荷兰79-1136ms-33Mbps-机房-纯净度99.9
+- port: 443
+  server: 176.94.74.21
+  skip-cert-verify: true
+  sni: 176.94.74.21
+  sub_tag: R002-260618
   tls: true
-  servername: 35752dr.es1.hopnode.icu
-  sni: 35752dr.es1.hopnode.icu
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: -F6NAsel9IcUOersJdLwRnQ8C-nQaae9lsFofHkfOE8
-    short-id: d5ecb7f638c7d229
+  type: http
+  udp: true
+  name: 德国16-1238ms-6Mbps-住宅-纯净度100.0
 - type: vless
   name: 瑞典
   server: 136.148.214.36
@@ -117,34 +212,91 @@ proxies:
   reality-opts:
     public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
     short-id: 5d790b096b251cd7
-- type: vless
-  name: 美国-90
-  server: xray-fqer2v7f-workspace-v5kuc1.cloady.io
+- name: NL_1-1.1MB-s
+  port: 9002
+  server: 84.17.47.125
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: NL_4-1.7MB-s
+  port: 9002
+  server: 84.17.47.148
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- port: 9002
+  server: 84.17.47.126
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+  name: 荷兰13-770ms-15Mbps-机房-纯净度97.3
+- port: 23856
+  server: 51.159.225.196
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  name: 荷兰18-776ms-24Mbps-机房-纯净度100.0
+- type: http
+  server: 89.124.11.9
   port: 443
-  uuid: 04716e85-9051-f320-8d18-a6e4396b80ac
+  tls: true
+  sni: 89.124.11.9
+  skip-cert-verify: true
+  name: 立陶宛01-858ms-22Mbps-机房-纯净度97.4
+- port: 443
+  server: 91.92.250.33
+  skip-cert-verify: true
+  tls: true
+  type: http
+  name: 波兰01-831ms-16Mbps-机房-纯净度100.0
+- name: NL_3-748KB-s
+  port: 9002
+  server: 84.17.47.150
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: RO_8-556KB-s
+  port: 9002
+  server: 193.176.84.32
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- type: vless
+  name: 爱沙尼亚-2
+  server: 79.182.72.1
+  port: 443
+  uuid: 63752397-93b6-4508-960e-d02af372e220
   udp: true
   tls: true
-  servername: xray-fqer2v7f-workspace-v5kuc1.cloady.io
-  sni: xray-fqer2v7f-workspace-v5kuc1.cloady.io
+  servername: 4d4f0et.ee5.safetunn.shop
+  sni: 4d4f0et.ee5.safetunn.shop
   skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ffeb22b7540ede98
-- type: vless
-  name: 荷兰-13
-  server: 76574ct.nl8.h1clayd.click
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  tls: true
-  servername: 76574ct.nl8.h1clayd.click
-  sni: 76574ct.nl8.h1clayd.click
-  skip-cert-verify: false
-  client-fingerprint: safari
+  client-fingerprint: firefox
   reality-opts:
-    public-key: 9zW5lTDbs9svY-lzlPp-pq0j2Sr6g031SY0E-3xSHDc
-    short-id: 2ca59bdc5121f921
+    public-key: ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI
+    short-id: e8295d03424ff37a
+- type: http
+  server: 35.233.232.48
+  port: 443
+  tls: true
+  sni: 35.233.232.48
+  skip-cert-verify: true
+  name: 美国12-519ms-205Mbps-机房-纯净度75.0
+- port: 443
+  server: 185.219.159.16
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  name: 拉脱维亚01-794ms-24Mbps-机房-纯净度98.9
 - type: vless
   name: 日期-12-13
   server: 13.141.51.162
@@ -159,21 +311,25 @@ proxies:
   reality-opts:
     public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
     short-id: e1fe01eaac657173
-- type: vless
-  name: 德国-3
-  server: 35752dr.es1.hopnode.icu
-  port: 25330
-  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
-  flow: xtls-rprx-vision
-  udp: true
+- name: NL_7-860KB-s
+  port: 9002
+  server: 84.17.47.149
+  skip-cert-verify: true
   tls: true
-  servername: 35752dr.es1.hopnode.icu
-  sni: 35752dr.es1.hopnode.icu
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: -F6NAsel9IcUOersJdLwRnQ8C-nQaae9lsFofHkfOE8
-    short-id: d5ecb7f638c7d229
+  type: http
+  udp: true
+- name: PT_1-2.2MB-s
+  port: 443
+  server: 149.22.86.14
+  skip-cert-verify: true
+  tls: true
+  type: http
+- type: http
+  server: 154.26.139.27
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  name: 新加坡02-1637ms-8Mbps-机房-纯净度99.9
 - type: vless
   name: 俄罗斯-3
   server: 45.15.179.54
@@ -188,70 +344,168 @@ proxies:
   reality-opts:
     public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
     short-id: 0b7a02ad3ef5b4e3
-- type: vless
-  name: 瑞士
-  server: 194.147.173.117
-  port: 443
-  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
+- type: trojan
+  name: 美国-86
+  server: sclass-c2.catcat321.com
+  port: 20003
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   udp: true
   tls: true
-  servername: uk1.connectsuite.org
-  sni: uk1.connectsuite.org
+  servername: hk.catxstar.com
+  sni: hk.catxstar.com
   skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /cdn-cgi/ws
-    headers:
-      Host: uk1.connectsuite.org
 - type: vless
-  name: 每天更新-请加电报群防止失联
-  server: 150.241.87.52
+  name: 塞舌尔
+  server: 196.196.148.85
   port: 443
-  uuid: ecc0e60a-f2cc-4266-8353-b228df89730a
-  flow: xtls-rprx-vision
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   udp: true
   tls: true
-  servername: pl.galacticworld.online
-  sni: pl.galacticworld.online
-  skip-cert-verify: false
-  client-fingerprint: qq
-  reality-opts:
-    public-key: GBO_paFyK9FihgPMH8r_vHa4IKMkSGfvAQ2fhPK_1H4
-- type: vless
-  name: 塞舌尔-12
-  server: 196.196.148.187
-  port: 443
-  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: 33999at.de22.hopnode.icu
-  sni: 33999at.de22.hopnode.icu
+  servername: 5d0319t.nl7.h1clayd.click
+  sni: 5d0319t.nl7.h1clayd.click
   skip-cert-verify: false
   client-fingerprint: chrome
   reality-opts:
-    public-key: HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q
-    short-id: 217d9020b82aa769
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+    short-id: 361d0dd59c70516f
+- type: vless
+  name: 塞舌尔-7
+  server: 196.242.10.27
+  port: 443
+  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
+  udp: true
+  tls: true
+  servername: 8d3887t.nl25.h1clayd.shop
+  sni: 8d3887t.nl25.h1clayd.shop
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
+    short-id: 3c32e1d148f1b29c
+- name: RO_7-1.2MB-s
+  port: 9002
+  server: 193.176.84.27
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: RO_9-1.5MB-s
+  port: 9002
+  server: 193.176.84.39
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: RO_6-2.1MB-s
+  port: 9002
+  server: 193.176.84.23
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- type: http
+  server: 23.133.176.14
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  name: 美国01-319ms-173Mbps-机房-纯净度100.0
+- port: 443
+  server: 134.65.17.77
+  skip-cert-verify: true
+  tls: true
+  type: http
+  name: BR01-885ms-11Mbps-机房-纯净度100.0
+- port: 443
+  server: 151.115.54.133
+  skip-cert-verify: true
+  tls: true
+  type: http
+  name: 波兰02-1019ms-25Mbps-机房-纯净度99.8
+- name: NL_6-1.2MB-s
+  port: 9002
+  server: 84.17.47.146
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- port: 443
+  server: 62.90.77.30
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+  name: 以色列01-1173ms-18Mbps-未知-纯净度100.0
+- type: vless
+  name: 免费VPN-tt.vg-FJOE2Mm
+  server: 6d0d3ct.se5.h1clayd.shop
+  port: 443
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  udp: true
+  tls: true
+  servername: 6d0d3ct.se5.h1clayd.shop
+  sni: 6d0d3ct.se5.h1clayd.shop
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+    short-id: 5d790b096b251cd7
 proxy-groups:
 - name: 🚀 免费节点自动选择
   type: url-test
   proxies: &id001
+  - 德国03-950ms-23Mbps-机房-纯净度100.0
+  - 荷兰67-992ms-31Mbps-机房-纯净度99.7
+  - 台湾01-522ms-17Mbps-住宅-纯净度100.0
   - 荷兰-16
-  - 爱沙尼亚
-  - 俄罗斯-8
-  - 爱沙尼亚-2
-  - 荷兰-5
-  - 塞舌尔-7
-  - 德国-9
-  - 瑞典
-  - 美国-90
+  - 美国11-515ms-161Mbps-机房-纯净度100.0
+  - RO_5-733KB-s
+  - 荷兰04-674ms-23Mbps-机房-纯净度97.3
+  - RO_2-661KB-s
+  - US_1-2.1MB-s
+  - 荷兰66-987ms-29Mbps-机房-纯净度97.3
   - 荷兰-13
+  - RO_1-687KB-s
+  - 俄罗斯-8
+  - 爱沙尼亚
+  - 荷兰14-770ms-19Mbps-机房-纯净度97.3
+  - RO_4-1.4MB-s
+  - 德国08-1118ms-30Mbps-机房-纯净度100.0
+  - 荷兰02-614ms-12Mbps-机房-纯净度100.0
+  - 荷兰-5
+  - RO_3-2.0MB-s
+  - 荷兰79-1136ms-33Mbps-机房-纯净度99.9
+  - 德国16-1238ms-6Mbps-住宅-纯净度100.0
+  - 瑞典
+  - NL_1-1.1MB-s
+  - NL_4-1.7MB-s
+  - 荷兰13-770ms-15Mbps-机房-纯净度97.3
+  - 荷兰18-776ms-24Mbps-机房-纯净度100.0
+  - 立陶宛01-858ms-22Mbps-机房-纯净度97.4
+  - 波兰01-831ms-16Mbps-机房-纯净度100.0
+  - NL_3-748KB-s
+  - RO_8-556KB-s
+  - 爱沙尼亚-2
+  - 美国12-519ms-205Mbps-机房-纯净度75.0
+  - 拉脱维亚01-794ms-24Mbps-机房-纯净度98.9
   - 日期-12-13
-  - 德国-3
+  - NL_7-860KB-s
+  - PT_1-2.2MB-s
+  - 新加坡02-1637ms-8Mbps-机房-纯净度99.9
   - 俄罗斯-3
-  - 瑞士
-  - 每天更新-请加电报群防止失联
-  - 塞舌尔-12
+  - 美国-86
+  - 塞舌尔
+  - 塞舌尔-7
+  - RO_7-1.2MB-s
+  - RO_9-1.5MB-s
+  - RO_6-2.1MB-s
+  - 美国01-319ms-173Mbps-机房-纯净度100.0
+  - BR01-885ms-11Mbps-机房-纯净度100.0
+  - 波兰02-1019ms-25Mbps-机房-纯净度99.8
+  - NL_6-1.2MB-s
+  - 以色列01-1173ms-18Mbps-未知-纯净度100.0
+  - 免费VPN-tt.vg-FJOE2Mm
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
