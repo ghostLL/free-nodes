@@ -1,18 +1,23 @@
 # 免费节点汇总 (自动收集+连通性测试, 每天更新)
-# 更新时间: 2026-12-13T10:32:00+08:00
-# 测试方式: mihomo-egress-cn; 连通 5/294, 保留 5 个
+# 更新时间: 2026-12-14T11:31:31+08:00
+# 测试方式: mihomo-egress-cn; 连通 16/62, 保留 16 个
 proxies:
-- type: hysteria2
-  name: _阿拉伯联合酋长国-4
-  server: 128.254.186.113
-  port: 13337
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  udp: true
-  servername: mother-earth.fyi
-  sni: mother-earth.fyi
-  skip-cert-verify: false
 - type: vless
-  name: _爱沙尼亚-5
+  name: 荷兰-16
+  server: 71b840t.de40.hopnode.icu
+  port: 443
+  uuid: a083b3b6-40b2-4e56-9a3d-dec544126d22
+  udp: true
+  tls: true
+  servername: 71b840t.de40.hopnode.icu
+  sni: 71b840t.de40.hopnode.icu
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
+    short-id: e572b6579ea525d4
+- type: vless
+  name: 爱沙尼亚
   server: 6eceedt.tr2.safetunn.shop
   port: 443
   uuid: 45e66283-51ea-4184-8104-bef27b73b989
@@ -27,7 +32,35 @@ proxies:
     public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
     short-id: 35743ad235e9b7aa
 - type: vless
-  name: _荷兰
+  name: 俄罗斯-8
+  server: 80.66.79.158
+  port: 443
+  uuid: 70dbe40d-1974-49ab-a293-cf6063298321
+  udp: true
+  tls: true
+  servername: 90ac46t.msk1.safetunn.shop
+  sni: 90ac46t.msk1.safetunn.shop
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24
+    short-id: ec25ece1e3a2ca63
+- type: vless
+  name: 爱沙尼亚-2
+  server: 79.182.72.1
+  port: 443
+  uuid: 63752397-93b6-4508-960e-d02af372e220
+  udp: true
+  tls: true
+  servername: 4d4f0et.ee5.safetunn.shop
+  sni: 4d4f0et.ee5.safetunn.shop
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI
+    short-id: e8295d03424ff37a
+- type: vless
+  name: 荷兰-5
   server: 8cc3e3t.us12.safetunn.shop
   port: 443
   uuid: 45e66283-51ea-4184-8104-bef27b73b989
@@ -42,43 +75,183 @@ proxies:
     public-key: 7rABrs8l4TeQlyUefECf3FZ4nj4qoTIM8lsgKQ6UpjI
     short-id: 0fce982486ad9e62
 - type: vless
-  name: _荷兰-19
-  server: 71b840t.de40.hopnode.icu
+  name: 塞舌尔-7
+  server: 196.242.10.27
   port: 443
-  uuid: a083b3b6-40b2-4e56-9a3d-dec544126d22
+  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
   udp: true
   tls: true
-  servername: 71b840t.de40.hopnode.icu
-  sni: 71b840t.de40.hopnode.icu
+  servername: 8d3887t.nl25.h1clayd.shop
+  sni: 8d3887t.nl25.h1clayd.shop
   skip-cert-verify: false
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   reality-opts:
-    public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
-    short-id: e572b6579ea525d4
+    public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
+    short-id: 3c32e1d148f1b29c
 - type: vless
-  name: _俄罗斯-102
-  server: cdn-usa.peregrine-sub.net
-  port: 25323
+  name: 德国-9
+  server: 169.40.37.218
+  port: 25330
   uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
   flow: xtls-rprx-vision
   udp: true
   tls: true
-  servername: cdn-usa.peregrine-sub.net
-  sni: cdn-usa.peregrine-sub.net
+  servername: 35752dr.es1.hopnode.icu
+  sni: 35752dr.es1.hopnode.icu
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: -F6NAsel9IcUOersJdLwRnQ8C-nQaae9lsFofHkfOE8
+    short-id: d5ecb7f638c7d229
+- type: vless
+  name: 瑞典
+  server: 136.148.214.36
+  port: 443
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  udp: true
+  tls: true
+  servername: 6d0d3ct.se5.h1clayd.shop
+  sni: 6d0d3ct.se5.h1clayd.shop
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+    short-id: 5d790b096b251cd7
+- type: vless
+  name: 美国-90
+  server: xray-fqer2v7f-workspace-v5kuc1.cloady.io
+  port: 443
+  uuid: 04716e85-9051-f320-8d18-a6e4396b80ac
+  udp: true
+  tls: true
+  servername: xray-fqer2v7f-workspace-v5kuc1.cloady.io
+  sni: xray-fqer2v7f-workspace-v5kuc1.cloady.io
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ffeb22b7540ede98
+- type: vless
+  name: 荷兰-13
+  server: 76574ct.nl8.h1clayd.click
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  udp: true
+  tls: true
+  servername: 76574ct.nl8.h1clayd.click
+  sni: 76574ct.nl8.h1clayd.click
   skip-cert-verify: false
   client-fingerprint: safari
   reality-opts:
-    public-key: MV2M8Vs3Gkznnm9OZXaPzkqU04IgY6j-a6bJBTy6Hl4
-    short-id: 9b4f3c3936a17085
+    public-key: 9zW5lTDbs9svY-lzlPp-pq0j2Sr6g031SY0E-3xSHDc
+    short-id: 2ca59bdc5121f921
+- type: vless
+  name: 日期-12-13
+  server: 13.141.51.162
+  port: 443
+  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+  udp: true
+  tls: true
+  servername: 55661dt.nl9.hopnode.icu
+  sni: 55661dt.nl9.hopnode.icu
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
+    short-id: e1fe01eaac657173
+- type: vless
+  name: 德国-3
+  server: 35752dr.es1.hopnode.icu
+  port: 25330
+  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: 35752dr.es1.hopnode.icu
+  sni: 35752dr.es1.hopnode.icu
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: -F6NAsel9IcUOersJdLwRnQ8C-nQaae9lsFofHkfOE8
+    short-id: d5ecb7f638c7d229
+- type: vless
+  name: 俄罗斯-3
+  server: 45.15.179.54
+  port: 443
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+  udp: true
+  tls: true
+  servername: bdc5a0t.lt4.h1clayd.click
+  sni: bdc5a0t.lt4.h1clayd.click
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+    short-id: 0b7a02ad3ef5b4e3
+- type: vless
+  name: 瑞士
+  server: 194.147.173.117
+  port: 443
+  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
+  udp: true
+  tls: true
+  servername: uk1.connectsuite.org
+  sni: uk1.connectsuite.org
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /cdn-cgi/ws
+    headers:
+      Host: uk1.connectsuite.org
+- type: vless
+  name: 每天更新-请加电报群防止失联
+  server: 150.241.87.52
+  port: 443
+  uuid: ecc0e60a-f2cc-4266-8353-b228df89730a
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: pl.galacticworld.online
+  sni: pl.galacticworld.online
+  skip-cert-verify: false
+  client-fingerprint: qq
+  reality-opts:
+    public-key: GBO_paFyK9FihgPMH8r_vHa4IKMkSGfvAQ2fhPK_1H4
+- type: vless
+  name: 塞舌尔-12
+  server: 196.196.148.187
+  port: 443
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: 33999at.de22.hopnode.icu
+  sni: 33999at.de22.hopnode.icu
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q
+    short-id: 217d9020b82aa769
 proxy-groups:
 - name: 🚀 免费节点自动选择
   type: url-test
   proxies: &id001
-  - _阿拉伯联合酋长国-4
-  - _爱沙尼亚-5
-  - _荷兰
-  - _荷兰-19
-  - _俄罗斯-102
+  - 荷兰-16
+  - 爱沙尼亚
+  - 俄罗斯-8
+  - 爱沙尼亚-2
+  - 荷兰-5
+  - 塞舌尔-7
+  - 德国-9
+  - 瑞典
+  - 美国-90
+  - 荷兰-13
+  - 日期-12-13
+  - 德国-3
+  - 俄罗斯-3
+  - 瑞士
+  - 每天更新-请加电报群防止失联
+  - 塞舌尔-12
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
