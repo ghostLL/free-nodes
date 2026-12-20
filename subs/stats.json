@@ -1,28 +1,27 @@
 {
-  "updated_at": "2026-12-19T02:31:09+00:00",
-  "date": "20261219",
+  "updated_at": "2026-12-20T02:31:13+00:00",
+  "date": "20261220",
   "test_method": "mihomo-egress-cn",
   "tested_from": "eurekaserver (China)",
   "sources": {
     "https://raw.githubusercontent.com/freefq/free/master/v2": 15,
-    "https://raw.githubusercontent.com/free18/v2ray/main/c.yaml": 517,
+    "https://raw.githubusercontent.com/free18/v2ray/main/c.yaml": 418,
     "https://raw.githubusercontent.com/oversizexl/FreeSubsCheck/main/mihomo.yaml": 90,
-    "https://raw.githubusercontent.com/hoooou/my_yml/main/%E4%BC%98%E9%80%89%E9%85%8D%E7%BD%AE.yaml": 174,
-    "https://raw.githubusercontent.com/free-nodes/clashfree/main/clash20261219.yml": 1
+    "https://raw.githubusercontent.com/hoooou/my_yml/main/%E4%BC%98%E9%80%89%E9%85%8D%E7%BD%AE.yaml": 753,
+    "https://raw.githubusercontent.com/free-nodes/clashfree/main/clash20261220.yml": 1
   },
   "fetched_total": 15,
-  "deduped": 515,
-  "reachable": 196,
-  "tcp_reachable": 303,
-  "egress_reachable": 196,
+  "deduped": 610,
+  "reachable": 221,
+  "tcp_reachable": 445,
+  "egress_reachable": 221,
   "kept": 100,
-  "skipped_unsupported_proto": 169,
-  "fastest_ms": 350,
+  "skipped_unsupported_proto": 264,
+  "fastest_ms": 414,
   "by_proto": {
     "http": 2,
-    "ss": 82,
-    "trojan": 3,
-    "vless": 10,
-    "vmess": 3
+    "ss": 90,
+    "vless": 3,
+    "vmess": 5
   }
 }
