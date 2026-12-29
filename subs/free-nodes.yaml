@@ -1,348 +1,65 @@
 # 免费节点汇总 (自动收集+连通性测试, 每天更新)
-# 更新时间: 2026-12-28T10:30:44+08:00
-# 测试方式: mihomo-egress-cn; 连通 65/218, 保留 65 个
+# 更新时间: 2026-12-29T10:30:39+08:00
+# 测试方式: mihomo-egress-cn; 连通 35/158, 保留 35 个
 proxies:
-- cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 64.204.147.90
-  type: ss
-  udp: true
-  name: 德国20-693ms-29Mbps-机房-纯净度95.3
-- server: 64.204.147.216
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 德国16-579ms-28Mbps-机房-纯净度95.3
-- port: 19362
-  server: 51.159.225.197
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  name: 荷兰01-616ms-11Mbps-机房-纯净度100.0
-- port: 443
-  server: 51.15.24.45
-  skip-cert-verify: true
-  tls: true
-  type: http
-  name: 荷兰18-993ms-26Mbps-机房-纯净度99.7
-- alterId: 0
-  cipher: auto
-  network: tcp
-  port: 1270
-  server: 64.204.147.251
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  name: 德国07-507ms-20Mbps-机房-纯净度95.3
-- name: NL_3-748KB-s
-  port: 9002
-  server: 84.17.47.150
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: NL_4-1.7MB-s
-  port: 9002
-  server: 84.17.47.148
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- server: 64.204.147.69
-  port: 11371
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  network: tcp
-  name: 德国12-545ms-18Mbps-机房-纯净度95.3
-- server: 178.83.209.160
-  port: 52014
+- server: 45.88.177.50
+  port: 8181
   type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  uuid: cb50f6c1-4425-479d-85ee-fa6c027c66c6
+  udp: true
+  tls: true
+  servername: simpsons-springfield.mult-universe.ru
+  reality-opts:
+    public-key: Iu1pjP6sBtOMgzhyflXOb9Gb6GM4yzttdkqwXPnbtQ0
+    short-id: facabd93fe5b9f41
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc
+  name: 荷兰03-648ms-137Mbps-机房-纯净度99.6
+- server: 217.60.32.26
+  port: 443
+  type: vless
+  uuid: 96d5b5b4-31c1-40ab-b9c8-ce1a8c7f2c0f
+  udp: true
+  tls: true
+  servername: api.weatherdesk.online
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: api.ve348
+  name: 荷兰07-343ms-30Mbps-机房-纯净度100.0
+- server: 143.246.195.157
+  port: 8448
+  type: vless
+  uuid: fd2d497a-8aa5-4786-a0ef-5ac778d249f3
   udp: true
   tls: true
   flow: xtls-rprx-vision
-  servername: cloudflare.com
+  servername: www.loopia.se
   reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
+    public-key: ipT42Jd5c_HMbbi-x0Qt12BGl2lGfJuZ5Im87DMfNGI
+    short-id: 497b9fa9b6050f45
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
   network: tcp
-  name: 瑞士01-719ms-23Mbps-机房-纯净度91.4
-- port: 443
-  server: 82.66.235.221
-  skip-cert-verify: true
+  name: 瑞典01-677ms-22Mbps-机房-纯净度99.8
+- server: 95.85.253.199
+  port: 443
+  type: vless
+  uuid: 180f01b2-629a-475b-ac36-080e0155b44a
+  udp: true
   tls: true
-  type: http
-  udp: true
-  name: 法国03-1033ms-26Mbps-住宅-纯净度100.0
-- type: vless
-  server: 164.138.2.35
-  port: 8443
-  uuid: 5d01aab9-4daf-4d0b-b4b7-467774895419
-  udp: true
-  network: tcp
   flow: xtls-rprx-vision
-  tls: true
-  servername: apple.com
-  client-fingerprint: edge
+  servername: lt.recloud.top
   reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-    short-id: 6ba85179e30d4fc2
-  name: 法国02-666ms-16Mbps-机房-纯净度99.6
-- type: vmess
-  network: tcp
-  server: 64.204.147.53
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-  delay: 2946
-  name: 德国02-510ms-22Mbps-机房-纯净度95.3
-- name: NL_6-1.2MB-s
-  port: 9002
-  server: 84.17.47.146
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- server: 45.88.182.244
-  port: 8443
-  type: vless
-  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
-  udp: true
-  tls: true
-  servername: stream.study.golangwikito.cfd
-  reality-opts:
-    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
-    short-id: ''
-  client-fingerprint: firefox
-  network: xhttp
-  xhttp-opts:
-    path: /
-    host: stream.study.golangwikito.cfd
-    mode: packet-up
-    x-padding-bytes: 100-500
-  name: 芬兰02-810ms-22Mbps-机房-纯净度99.6
-- server: 82.41.188.145
-  port: 443
-  type: vless
-  uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
-  udp: true
-  tls: true
-  servername: 5852aax.pl7.fernpath.top
-  reality-opts:
-    public-key: H4v527IkwSBPHiYJ_X4MNt6hBM4OZ1PF8WYoX_9GEQ8
-    short-id: c03a3603d7c73b68
+    public-key: zli_pfX8mw7Eiu2w7EjQ8IYQ1oVcTWxPZRmGJ_Fhals
+    short-id: 295cbd241c
+    support-x25519mlkem768: true
   client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /6f05d6ead046
-    host: 5852aax.pl7.fernpath.top
-    mode: auto
-  name: 波兰05-978ms-15Mbps-机房-纯净度100.0
-- server: 64.204.147.89
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
   network: tcp
-  name: 德国03-508ms-20Mbps-机房-纯净度95.3
-- port: 443
-  server: 213.109.163.119
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  name: 德国22-821ms-21Mbps-机房-纯净度99.8
-- server: 136.176.125.6
-  port: 11371
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  network: tcp
-  name: 德国05-510ms-20Mbps-机房-纯净度100.0
-- server: 79.182.72.100
-  port: 443
-  type: vless
-  uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
-  udp: true
-  tls: true
-  servername: 5852aax.pl7.fernpath.top
-  reality-opts:
-    public-key: H4v527IkwSBPHiYJ_X4MNt6hBM4OZ1PF8WYoX_9GEQ8
-    short-id: c03a3603d7c73b68
-  client-fingerprint: firefox
-  network: xhttp
-  xhttp-opts:
-    path: /6f05d6ead046
-    host: 5852aax.pl7.fernpath.top
-    mode: auto
-  name: 波兰06-728ms-20Mbps-机房-纯净度100.0
-- server: r7.pythonmakemigreat.wiki
-  port: 8443
-  type: vless
-  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
-  udp: true
-  tls: true
-  servername: cdn.study.golangwikito.cfd
-  reality-opts:
-    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
-    short-id: 40a4b9403abe554c
-  client-fingerprint: edge
-  network: xhttp
-  xhttp-opts:
-    path: /
-    host: cdn.study.golangwikito.cfd
-    mode: packet-up
-    x-padding-bytes: 100-500
-  name: 荷兰22-876ms-20Mbps-机房-纯净度98.8
-- type: http
-  server: 51.158.243.91
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  name: 荷兰19-740ms-28Mbps-机房-纯净度99.7
-- port: 443
-  server: 23.133.176.14
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  name: 美国01-215ms-1051Mbps-机房-纯净度100.0
-- port: 443
-  server: 159.69.94.125
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-  name: 德国28-998ms-29Mbps-机房-纯净度100.0
-- name: NL_1-1.1MB-s
-  port: 9002
-  server: 84.17.47.125
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- server: kx7.pythonmakemigreat.wiki
-  port: 8443
-  type: vless
-  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
-  udp: true
-  tls: true
-  servername: cdn.study.golangwikito.cfd
-  reality-opts:
-    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
-    short-id: 40a4b9403abe554c
-  client-fingerprint: firefox
-  network: xhttp
-  xhttp-opts:
-    path: /
-    host: cdn.study.golangwikito.cfd
-    mode: packet-up
-    x-padding-bytes: 100-500
-  name: 瑞典03-813ms-18Mbps-机房-纯净度100.0
-- name: NL_7-860KB-s
-  port: 9002
-  server: 84.17.47.149
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- server: 132.243.65.220
-  port: 8443
-  type: vless
-  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-  udp: true
-  tls: true
-  servername: ee3.relayhub.icu
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /connect
-    host: ee3.relayhub.icu
-    mode: packet-up
-  name: 爱沙尼亚03-808ms-18Mbps-机房-纯净度100.0
-- type: http
-  server: 162.243.146.243
-  port: 443
-  username: testuser1
-  password: e4b72b531a2d10900519
-  tls: true
-  sni: a2f392f3.acsnet.co
-  name: 美国06-438ms-4Mbps-机房-纯净度99.3
-- port: 9002
-  server: 84.17.47.124
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  name: 荷兰03-652ms-17Mbps-机房-纯净度97.1
-- server: r8.pythonmakemigreat.wiki
-  port: 8443
-  type: vless
-  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
-  udp: true
-  tls: true
-  servername: cdn.study.golangwikito.cfd
-  reality-opts:
-    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
-    short-id: ''
-  client-fingerprint: safari
-  network: xhttp
-  xhttp-opts:
-    path: /
-    host: cdn.study.golangwikito.cfd
-    mode: packet-up
-    x-padding-bytes: 100-500
-  name: 瑞典04-867ms-23Mbps-机房-纯净度100.0
-- port: 443
-  server: 64.98.50.100
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  name: 美国09-502ms-435Mbps-机房-纯净度100.0
-- server: sparkling-gadabout.quick-cdn.net
-  port: 443
-  type: vless
-  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
-  udp: true
-  tls: true
-  servername: sparkling-gadabout.quick-cdn.net
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: sparkling-gadabout.quick-cdn.net
-  name: 美国07-493ms-25Mbps-机房-纯净度49.6
+  name: 波兰02-632ms-19Mbps-机房-纯净度100.0
 - server: speedtest.velaroorts.ir
   port: 443
   type: vless
@@ -360,38 +77,133 @@ proxies:
     no-grpc-header: true
     x-padding-bytes: 100-1000
   udp: true
-  name: 荷兰21-852ms-20Mbps-住宅-纯净度100.0
-- port: 9002
-  server: 84.17.47.126
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  name: 荷兰08-656ms-27Mbps-机房-纯净度97.3
-- name: RO_7-1.2MB-s
+  name: 荷兰06-890ms-31Mbps-住宅-纯净度100.0
+- name: NL_7-860KB-s
   port: 9002
-  server: 193.176.84.27
+  server: 84.17.47.149
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
+- server: 179.253.95.188
+  port: 2053
+  type: vless
+  uuid: d78cfeb8-5286-4d0e-8fa8-96c0bd173a24
+  udp: true
+  tls: true
+  servername: streamlive.portal-guard.com
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /assets/stream-7e92c4/
+    host: streamlive.portal-guard.com
+    mode: auto
+  name: 波兰05-946ms-27Mbps-机房-纯净度100.0
 - server: api.ferrin.uk
   port: 443
   type: vless
-  uuid: bc28780a-98a3-409f-9343-70bf2260f31e
+  uuid: a7eb55b9-4309-4c82-a50b-913ea60afa58
   udp: true
   tls: true
-  servername: bc28780a.ferrin.uk
+  servername: a7eb55b9.ferrin.uk
   client-fingerprint: firefox
   network: xhttp
   xhttp-opts:
-    path: /fi
-    host: bc28780a.ferrin.uk
+    path: /uk
+    host: a7eb55b9.ferrin.uk
     mode: stream-one
-  name: 芬兰01-545ms-26Mbps-机房-纯净度99.6
-- name: US_1-2.1MB-s
+  name: 英国01-505ms-21Mbps-机房-纯净度100.0
+- name: NL_1-1.1MB-s
   port: 9002
-  server: 138.199.35.198
+  server: 84.17.47.125
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- server: 179.253.95.172
+  port: 2053
+  type: vless
+  uuid: f1e1ac72-7611-4438-acd3-e33454773620
+  udp: true
+  tls: true
+  servername: streamlive.portal-guard.com
+  client-fingerprint: firefox
+  network: xhttp
+  xhttp-opts:
+    path: /assets/stream-7e92c4/
+    host: streamlive.portal-guard.com
+    mode: auto
+  name: 波兰04-728ms-21Mbps-机房-纯净度100.0
+- server: 78.40.209.238
+  port: 443
+  type: vless
+  uuid: a1e766a0-bc27-4d08-a462-98ac9e26db31
+  udp: true
+  tls: true
+  servername: mennetwork.com
+  reality-opts:
+    public-key: pCeD1QRrKZk3GFSJ1HPYi7nsDiOaViF5LeJUosmgQx0
+    short-id: 6789f9d3
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /
+    host: sempre.moscow
+    mode: auto
+  name: 芬兰01-990ms-23Mbps-机房-纯净度100.0
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  network: xhttp
+  port: 8443
+  server: 132.243.65.220
+  servername: ee3.relayhub.icu
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  xhttp-opts:
+    mode: packet-up
+    path: /connect
+  name: 爱沙尼亚01-922ms-19Mbps-机房-纯净度100.0
+- server: sw3.abyssguard.online
+  port: 8443
+  type: vless
+  uuid: f4826dca-0f6a-4441-9a04-ec25b016eab5
+  tls: true
+  flow: xtls-rprx-vision
+  servername: sw3.abyssguard.online
+  client-fingerprint: qq
+  network: tcp
+  udp: true
+  name: 瑞典02-1155ms-4Mbps-机房-纯净度100.0
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  encryption: none
+  network: xhttp
+  port: 443
+  server: 134.17.14.124
+  servername: byw-2.avito.business
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8d562809-fcba-4612-a8bb-e5e008c36112
+  xhttp-opts:
+    mode: stream-one
+    path: /api/v2/upload/8a3f1c5be24d2854
+    reuse-settings:
+      h-keep-alive-period: 45
+      h-max-request-times: 1200-1800
+      h-max-reusable-secs: 3600-6000
+      max-connections: '2'
+  xudp: true
+  name: 德国03-638ms-23Mbps-机房-纯净度未知
+- name: RO_4-1.4MB-s
+  port: 9002
+  server: 193.176.84.20
   skip-cert-verify: true
   tls: true
   type: http
@@ -403,48 +215,56 @@ proxies:
   tls: true
   type: http
   udp: true
-- port: 443
-  server: 185.250.38.137
+- name: RO_7-1.2MB-s
+  port: 9002
+  server: 193.176.84.27
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-  name: 新加坡13-1344ms-14Mbps-机房-纯净度99.6
-- server: barbered-mattocks.video-streams.org
+- server: 129.101.124.132
   port: 443
   type: vless
-  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+  uuid: 8e8aed49-cd8c-4673-9673-28f274a1f861
   udp: true
   tls: true
-  servername: barbered-mattocks.video-streams.org
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: barbered-mattocks.video-streams.org
-  name: 美国04-342ms-27Mbps-机房-纯净度49.6
-- server: r9.pythonmakemigreat.wiki
-  port: 8443
-  type: vless
-  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
-  udp: true
-  tls: true
-  servername: stream.study.golangwikito.cfd
+  flow: xtls-rprx-vision
+  servername: pro.fizdoc.ru
   reality-opts:
-    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
-    short-id: ''
-  client-fingerprint: safari
+    public-key: eDY1YyoxhNWwBG3upVuAGL0XbaJTrRId_ZVktZDDfT4
+    short-id: a1b2c3d4e5f6
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: tcp
+  name: 荷兰05-731ms-21Mbps-机房-纯净度100.0
+- server: 85.234.66.107
+  port: 443
+  type: vless
+  uuid: 109bf263-84ae-4383-a535-9aa3afc41fea
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: app.mdmmedia.net
+  client-fingerprint: firefox
+  network: tcp
+  name: 葡萄牙01-1229ms-25Mbps-机房-纯净度99.9
+- server: 179.253.95.183
+  port: 2053
+  type: vless
+  uuid: d78cfeb8-5286-4d0e-8fa8-96c0bd173a24
+  udp: true
+  tls: true
+  servername: streamlive.portal-guard.com
+  client-fingerprint: chrome
   network: xhttp
   xhttp-opts:
-    path: /
-    host: stream.study.golangwikito.cfd
-    mode: packet-up
-    x-padding-bytes: 100-500
-  name: 芬兰03-928ms-19Mbps-机房-纯净度99.6
-- name: RO_8-556KB-s
+    path: /assets/stream-7e92c4/
+    host: streamlive.portal-guard.com
+    mode: auto
+  name: 波兰01-724ms-21Mbps-机房-纯净度100.0
+- name: RO_6-2.1MB-s
   port: 9002
-  server: 193.176.84.32
+  server: 193.176.84.23
   skip-cert-verify: true
   tls: true
   type: http
@@ -456,175 +276,29 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: RO_3-2.0MB-s
+- name: NL_3-748KB-s
   port: 9002
-  server: 193.176.84.25
+  server: 84.17.47.150
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- server: piracy-android.video-streams.org
-  port: 443
-  type: vless
-  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
-  udp: true
-  tls: true
-  servername: piracy-android.video-streams.org
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: piracy-android.video-streams.org
-  name: 美国05-377ms-336Mbps-机房-纯净度49.6
-- server: imaginary-warren.video-streams.org
-  port: 443
-  type: vless
-  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
-  udp: true
-  tls: true
-  servername: imaginary-warren.video-streams.org
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: imaginary-warren.video-streams.org
-  name: 美国08-407ms-207Mbps-机房-纯净度49.6
-- name: RO_9-1.5MB-s
+- name: NL_4-1.7MB-s
   port: 9002
-  server: 193.176.84.39
+  server: 84.17.47.148
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- server: joyfuller-altruists.quick-cdn.net
-  port: 443
+- server: 194.195.95.247
+  port: 24527
   type: vless
-  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+  uuid: 5ab66aba-6f8a-44d7-add2-f96f2f13b83d
   udp: true
-  tls: true
-  servername: joyfuller-altruists.quick-cdn.net
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: joyfuller-altruists.quick-cdn.net
-  name: 美国10-526ms-138Mbps-机房-纯净度49.6
-- server: 64.204.147.161
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
+  tls: false
+  encryption: mlkem768x25519plus.native.0rtt.lU6SmxQZTw39Bp8Laj64S57IaSBr_PUNyYQ7ZBmh518
   network: tcp
-  name: 德国18-638ms-28Mbps-机房-纯净度95.3
-- port: 8443
-  server: 77.221.136.60
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  name: 英国06-778ms-15Mbps-机房-纯净度100.0
-- port: 443
-  server: 185.250.38.135
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  name: 新加坡11-1463ms-15Mbps-机房-纯净度99.6
-- port: 443
-  server: 194.233.73.140
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  name: 新加坡04-1699ms-14Mbps-机房-纯净度99.5
-- name: RO_4-1.4MB-s
-  port: 9002
-  server: 193.176.84.20
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: RO_6-2.1MB-s
-  port: 9002
-  server: 193.176.84.23
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- port: 443
-  server: 154.26.138.233
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  name: 新加坡16-1314ms-13Mbps-机房-纯净度99.9
-- type: http
-  server: 154.26.138.229
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  name: 新加坡01-1402ms-14Mbps-机房-纯净度99.9
-- password: e4b72b531a2d10900519
-  port: 443
-  server: 167.172.172.190
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: testuser1
-  name: 德国23-756ms-4Mbps-机房-纯净度98.8
-- type: http
-  server: 154.26.138.248
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  name: 新加坡10-1642ms-12Mbps-机房-纯净度99.9
-- type: http
-  server: 154.26.138.75
-  port: 443
-  tls: true
-  sni: 154.26.138.75
-  skip-cert-verify: true
-  name: 新加坡19-1374ms-11Mbps-机房-纯净度99.9
-- port: 443
-  server: 154.26.138.157
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  name: 新加坡14-1431ms-14Mbps-机房-纯净度99.9
-- password: e4b72b531a2d10900519
-  port: 443
-  server: 206.189.118.214
-  sni: cebd76d6.acsnet.co
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  username: testuser1
-  udp: true
-  name: 英国01-700ms-33Mbps-机房-纯净度98.7
-- type: http
-  server: 82.196.9.7
-  port: 443
-  username: testuser1
-  password: e4b72b531a2d10900519
-  tls: true
-  sni: 52c40907.acsnet.co
-  name: 荷兰17-845ms-26Mbps-机房-纯净度99.9
-- port: 443
-  server: 154.26.138.249
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  name: 新加坡02-1498ms-11Mbps-机房-纯净度99.9
+  name: 拉脱维亚01-723ms-19Mbps-机房-纯净度100.0
 - name: RO_5-733KB-s
   port: 9002
   server: 193.176.84.31
@@ -632,82 +306,130 @@ proxies:
   tls: true
   type: http
   udp: true
-- port: 443
-  server: 176.94.74.21
+- server: 41.73.0.100
+  port: 30002
+  type: vless
+  uuid: 593e6509-248a-4d3f-920d-a6bdd4392578
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: www.microsoft.com
+  reality-opts:
+    public-key: Ytkb0JZAlJT4zYZIuxxvrw2dRNxFZlCXMsJtDaIHAzk
+    short-id: aa54ec35c3f0edd3
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: tcp
+  name: NG01-1410ms-10Mbps-住宅-纯净度99.2
+- name: RO_8-556KB-s
+  port: 9002
+  server: 193.176.84.32
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-  name: 德国26-933ms-8Mbps-住宅-纯净度100.0
+- name: US_1-2.1MB-s
+  port: 9002
+  server: 138.199.35.198
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: NL_6-1.2MB-s
+  port: 9002
+  server: 84.17.47.146
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: RO_9-1.5MB-s
+  port: 9002
+  server: 193.176.84.39
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- server: 129.225.187.42
+  port: 20000
+  type: vless
+  uuid: 094fc5a0-dfbd-4327-917e-3d0b50efb662
+  udp: true
+  tls: true
+  servername: www.intel.com
+  reality-opts:
+    public-key: IzT_axTKdLtbaqO-iOImSqw2y0TWb_fC-WaDCyzSVG8
+    short-id: 37a9409c
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: tcp
+  name: 日本01-810ms-16Mbps-机房-纯净度100.0
+- server: 178.83.209.97
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: tcp
+  name: 瑞士01-706ms-28Mbps-机房-纯净度90.6
+- name: PT_1-2.2MB-s
+  port: 443
+  server: 149.22.86.14
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: RO_3-2.0MB-s
+  port: 9002
+  server: 193.176.84.25
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 proxy-groups:
 - name: 🚀 免费节点自动选择
   type: url-test
   proxies: &id001
-  - 德国20-693ms-29Mbps-机房-纯净度95.3
-  - 德国16-579ms-28Mbps-机房-纯净度95.3
-  - 荷兰01-616ms-11Mbps-机房-纯净度100.0
-  - 荷兰18-993ms-26Mbps-机房-纯净度99.7
-  - 德国07-507ms-20Mbps-机房-纯净度95.3
+  - 荷兰03-648ms-137Mbps-机房-纯净度99.6
+  - 荷兰07-343ms-30Mbps-机房-纯净度100.0
+  - 瑞典01-677ms-22Mbps-机房-纯净度99.8
+  - 波兰02-632ms-19Mbps-机房-纯净度100.0
+  - 荷兰06-890ms-31Mbps-住宅-纯净度100.0
+  - NL_7-860KB-s
+  - 波兰05-946ms-27Mbps-机房-纯净度100.0
+  - 英国01-505ms-21Mbps-机房-纯净度100.0
+  - NL_1-1.1MB-s
+  - 波兰04-728ms-21Mbps-机房-纯净度100.0
+  - 芬兰01-990ms-23Mbps-机房-纯净度100.0
+  - 爱沙尼亚01-922ms-19Mbps-机房-纯净度100.0
+  - 瑞典02-1155ms-4Mbps-机房-纯净度100.0
+  - 德国03-638ms-23Mbps-机房-纯净度未知
+  - RO_4-1.4MB-s
+  - RO_2-661KB-s
+  - RO_7-1.2MB-s
+  - 荷兰05-731ms-21Mbps-机房-纯净度100.0
+  - 葡萄牙01-1229ms-25Mbps-机房-纯净度99.9
+  - 波兰01-724ms-21Mbps-机房-纯净度100.0
+  - RO_6-2.1MB-s
+  - RO_1-687KB-s
   - NL_3-748KB-s
   - NL_4-1.7MB-s
-  - 德国12-545ms-18Mbps-机房-纯净度95.3
-  - 瑞士01-719ms-23Mbps-机房-纯净度91.4
-  - 法国03-1033ms-26Mbps-住宅-纯净度100.0
-  - 法国02-666ms-16Mbps-机房-纯净度99.6
-  - 德国02-510ms-22Mbps-机房-纯净度95.3
-  - NL_6-1.2MB-s
-  - 芬兰02-810ms-22Mbps-机房-纯净度99.6
-  - 波兰05-978ms-15Mbps-机房-纯净度100.0
-  - 德国03-508ms-20Mbps-机房-纯净度95.3
-  - 德国22-821ms-21Mbps-机房-纯净度99.8
-  - 德国05-510ms-20Mbps-机房-纯净度100.0
-  - 波兰06-728ms-20Mbps-机房-纯净度100.0
-  - 荷兰22-876ms-20Mbps-机房-纯净度98.8
-  - 荷兰19-740ms-28Mbps-机房-纯净度99.7
-  - 美国01-215ms-1051Mbps-机房-纯净度100.0
-  - 德国28-998ms-29Mbps-机房-纯净度100.0
-  - NL_1-1.1MB-s
-  - 瑞典03-813ms-18Mbps-机房-纯净度100.0
-  - NL_7-860KB-s
-  - 爱沙尼亚03-808ms-18Mbps-机房-纯净度100.0
-  - 美国06-438ms-4Mbps-机房-纯净度99.3
-  - 荷兰03-652ms-17Mbps-机房-纯净度97.1
-  - 瑞典04-867ms-23Mbps-机房-纯净度100.0
-  - 美国09-502ms-435Mbps-机房-纯净度100.0
-  - 美国07-493ms-25Mbps-机房-纯净度49.6
-  - 荷兰21-852ms-20Mbps-住宅-纯净度100.0
-  - 荷兰08-656ms-27Mbps-机房-纯净度97.3
-  - RO_7-1.2MB-s
-  - 芬兰01-545ms-26Mbps-机房-纯净度99.6
-  - US_1-2.1MB-s
-  - RO_2-661KB-s
-  - 新加坡13-1344ms-14Mbps-机房-纯净度99.6
-  - 美国04-342ms-27Mbps-机房-纯净度49.6
-  - 芬兰03-928ms-19Mbps-机房-纯净度99.6
-  - RO_8-556KB-s
-  - RO_1-687KB-s
-  - RO_3-2.0MB-s
-  - 美国05-377ms-336Mbps-机房-纯净度49.6
-  - 美国08-407ms-207Mbps-机房-纯净度49.6
-  - RO_9-1.5MB-s
-  - 美国10-526ms-138Mbps-机房-纯净度49.6
-  - 德国18-638ms-28Mbps-机房-纯净度95.3
-  - 英国06-778ms-15Mbps-机房-纯净度100.0
-  - 新加坡11-1463ms-15Mbps-机房-纯净度99.6
-  - 新加坡04-1699ms-14Mbps-机房-纯净度99.5
-  - RO_4-1.4MB-s
-  - RO_6-2.1MB-s
-  - 新加坡16-1314ms-13Mbps-机房-纯净度99.9
-  - 新加坡01-1402ms-14Mbps-机房-纯净度99.9
-  - 德国23-756ms-4Mbps-机房-纯净度98.8
-  - 新加坡10-1642ms-12Mbps-机房-纯净度99.9
-  - 新加坡19-1374ms-11Mbps-机房-纯净度99.9
-  - 新加坡14-1431ms-14Mbps-机房-纯净度99.9
-  - 英国01-700ms-33Mbps-机房-纯净度98.7
-  - 荷兰17-845ms-26Mbps-机房-纯净度99.9
-  - 新加坡02-1498ms-11Mbps-机房-纯净度99.9
+  - 拉脱维亚01-723ms-19Mbps-机房-纯净度100.0
   - RO_5-733KB-s
-  - 德国26-933ms-8Mbps-住宅-纯净度100.0
+  - NG01-1410ms-10Mbps-住宅-纯净度99.2
+  - RO_8-556KB-s
+  - US_1-2.1MB-s
+  - NL_6-1.2MB-s
+  - RO_9-1.5MB-s
+  - 日本01-810ms-16Mbps-机房-纯净度100.0
+  - 瑞士01-706ms-28Mbps-机房-纯净度90.6
+  - PT_1-2.2MB-s
+  - RO_3-2.0MB-s
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
