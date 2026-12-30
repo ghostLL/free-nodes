@@ -1,50 +1,43 @@
 # 免费节点汇总 (自动收集+连通性测试, 每天更新)
-# 更新时间: 2026-12-29T10:30:39+08:00
-# 测试方式: mihomo-egress-cn; 连通 35/158, 保留 35 个
+# 更新时间: 2026-12-30T10:30:38+08:00
+# 测试方式: mihomo-egress-cn; 连通 24/123, 保留 24 个
 proxies:
-- server: 45.88.177.50
-  port: 8181
-  type: vless
-  uuid: cb50f6c1-4425-479d-85ee-fa6c027c66c6
-  udp: true
-  tls: true
-  servername: simpsons-springfield.mult-universe.ru
-  reality-opts:
-    public-key: Iu1pjP6sBtOMgzhyflXOb9Gb6GM4yzttdkqwXPnbtQ0
-    short-id: facabd93fe5b9f41
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc
-  name: 荷兰03-648ms-137Mbps-机房-纯净度99.6
-- server: 217.60.32.26
-  port: 443
-  type: vless
-  uuid: 96d5b5b4-31c1-40ab-b9c8-ce1a8c7f2c0f
-  udp: true
-  tls: true
-  servername: api.weatherdesk.online
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: api.ve348
-  name: 荷兰07-343ms-30Mbps-机房-纯净度100.0
-- server: 143.246.195.157
-  port: 8448
+- server: 81.180.93.162
+  port: 858
   type: vless
   uuid: fd2d497a-8aa5-4786-a0ef-5ac778d249f3
   udp: true
   tls: true
   flow: xtls-rprx-vision
-  servername: www.loopia.se
+  servername: mobile.telekom.ro
   reality-opts:
-    public-key: ipT42Jd5c_HMbbi-x0Qt12BGl2lGfJuZ5Im87DMfNGI
-    short-id: 497b9fa9b6050f45
+    public-key: pkXw-bIo_cCG58wzJX_U2IDxnLnrevJk3Zdo4ft2eTE
+    short-id: b25fad35f7a026d8
     support-x25519mlkem768: true
   client-fingerprint: chrome
   network: tcp
-  name: 瑞典01-677ms-22Mbps-机房-纯净度99.8
+  name: 罗马尼亚01-1222ms-15Mbps-机房-纯净度100.0
+- name: NL_1-1.1MB-s
+  port: 9002
+  server: 84.17.47.125
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: NL_7-860KB-s
+  port: 9002
+  server: 84.17.47.149
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: NL_3-748KB-s
+  port: 9002
+  server: 84.17.47.150
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - server: 95.85.253.199
   port: 443
   type: vless
@@ -59,151 +52,39 @@ proxies:
     support-x25519mlkem768: true
   client-fingerprint: chrome
   network: tcp
-  name: 波兰02-632ms-19Mbps-机房-纯净度100.0
-- server: speedtest.velaroorts.ir
-  port: 443
-  type: vless
-  uuid: 91354a25-a7d5-4e9e-a8b1-7dcefe17d148
-  tls: true
-  alpn:
-  - h2
-  servername: speedtest.velaroorts.ir
-  client-fingerprint: firefox
-  network: xhttp
-  xhttp-opts:
-    path: /tulip
-    host: speedtest.velaroorts.ir
-    mode: stream-one
-    no-grpc-header: true
-    x-padding-bytes: 100-1000
-  udp: true
-  name: 荷兰06-890ms-31Mbps-住宅-纯净度100.0
-- name: NL_7-860KB-s
+  name: 波兰01-708ms-30Mbps-机房-纯净度100.0
+- name: NL_6-1.2MB-s
   port: 9002
-  server: 84.17.47.149
+  server: 84.17.47.146
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- server: 179.253.95.188
-  port: 2053
+- server: 143.246.195.157
+  port: 8448
   type: vless
-  uuid: d78cfeb8-5286-4d0e-8fa8-96c0bd173a24
+  uuid: fd2d497a-8aa5-4786-a0ef-5ac778d249f3
   udp: true
-  tls: true
-  servername: streamlive.portal-guard.com
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /assets/stream-7e92c4/
-    host: streamlive.portal-guard.com
-    mode: auto
-  name: 波兰05-946ms-27Mbps-机房-纯净度100.0
-- server: api.ferrin.uk
-  port: 443
-  type: vless
-  uuid: a7eb55b9-4309-4c82-a50b-913ea60afa58
-  udp: true
-  tls: true
-  servername: a7eb55b9.ferrin.uk
-  client-fingerprint: firefox
-  network: xhttp
-  xhttp-opts:
-    path: /uk
-    host: a7eb55b9.ferrin.uk
-    mode: stream-one
-  name: 英国01-505ms-21Mbps-机房-纯净度100.0
-- name: NL_1-1.1MB-s
-  port: 9002
-  server: 84.17.47.125
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- server: 179.253.95.172
-  port: 2053
-  type: vless
-  uuid: f1e1ac72-7611-4438-acd3-e33454773620
-  udp: true
-  tls: true
-  servername: streamlive.portal-guard.com
-  client-fingerprint: firefox
-  network: xhttp
-  xhttp-opts:
-    path: /assets/stream-7e92c4/
-    host: streamlive.portal-guard.com
-    mode: auto
-  name: 波兰04-728ms-21Mbps-机房-纯净度100.0
-- server: 78.40.209.238
-  port: 443
-  type: vless
-  uuid: a1e766a0-bc27-4d08-a462-98ac9e26db31
-  udp: true
-  tls: true
-  servername: mennetwork.com
-  reality-opts:
-    public-key: pCeD1QRrKZk3GFSJ1HPYi7nsDiOaViF5LeJUosmgQx0
-    short-id: 6789f9d3
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /
-    host: sempre.moscow
-    mode: auto
-  name: 芬兰01-990ms-23Mbps-机房-纯净度100.0
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  network: xhttp
-  port: 8443
-  server: 132.243.65.220
-  servername: ee3.relayhub.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-  xhttp-opts:
-    mode: packet-up
-    path: /connect
-  name: 爱沙尼亚01-922ms-19Mbps-机房-纯净度100.0
-- server: sw3.abyssguard.online
-  port: 8443
-  type: vless
-  uuid: f4826dca-0f6a-4441-9a04-ec25b016eab5
   tls: true
   flow: xtls-rprx-vision
-  servername: sw3.abyssguard.online
-  client-fingerprint: qq
-  network: tcp
-  udp: true
-  name: 瑞典02-1155ms-4Mbps-机房-纯净度100.0
-- alpn:
-  - h2
+  servername: www.loopia.se
+  reality-opts:
+    public-key: ipT42Jd5c_HMbbi-x0Qt12BGl2lGfJuZ5Im87DMfNGI
+    short-id: 497b9fa9b6050f45
+    support-x25519mlkem768: true
   client-fingerprint: chrome
-  encryption: none
-  network: xhttp
-  port: 443
-  server: 134.17.14.124
-  servername: byw-2.avito.business
-  tls: true
-  type: vless
-  udp: true
-  uuid: 8d562809-fcba-4612-a8bb-e5e008c36112
-  xhttp-opts:
-    mode: stream-one
-    path: /api/v2/upload/8a3f1c5be24d2854
-    reuse-settings:
-      h-keep-alive-period: 45
-      h-max-request-times: 1200-1800
-      h-max-reusable-secs: 3600-6000
-      max-connections: '2'
-  xudp: true
-  name: 德国03-638ms-23Mbps-机房-纯净度未知
+  network: tcp
+  name: 瑞典03-881ms-17Mbps-机房-纯净度99.8
 - name: RO_4-1.4MB-s
   port: 9002
   server: 193.176.84.20
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: NL_4-1.7MB-s
+  port: 9002
+  server: 84.17.47.148
   skip-cert-verify: true
   tls: true
   type: http
@@ -215,53 +96,65 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: RO_7-1.2MB-s
+- server: 178.160.229.121
+  port: 443
+  type: vless
+  uuid: 8800cf1c-6a70-42e2-98e3-bf8308bacfbe
+  udp: true
+  tls: true
+  servername: base.reservps.live
+  reality-opts:
+    public-key: 1DFPjPAr5meUaXBdTX2WMZu9BWV39TXV5N36Ske6_A0
+    short-id: a7df9e0cde3e1d79
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /api/v1/tiles
+    host: base.reservps.live
+    mode: packet-up
+  name: AM01-1110ms-13Mbps-住宅-纯净度99.9
+- name: US_1-2.1MB-s
   port: 9002
-  server: 193.176.84.27
+  server: 138.199.35.198
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- server: 129.101.124.132
+- client-fingerprint: chrome
+  network: xhttp
+  port: 443
+  server: 52.84.150.167
+  servername: sh.zyrpaketsalam.online
+  tls: true
+  type: vless
+  udp: true
+  uuid: 65e817bd-d972-489d-865c-1a165dee79df
+  xhttp-opts:
+    host: sh.zyrpaketsalam.online
+    mode: packet-up
+    path: /api/sync/v3
+  xudp: true
+  name: 瑞典01-701ms-23Mbps-机房-纯净度100.0
+- server: us.soonteam.online
   port: 443
   type: vless
-  uuid: 8e8aed49-cd8c-4673-9673-28f274a1f861
+  uuid: 73c92711-93a4-42cc-8407-a294ca4e4aaf
   udp: true
   tls: true
-  flow: xtls-rprx-vision
-  servername: pro.fizdoc.ru
+  servername: mongodb.com
   reality-opts:
-    public-key: eDY1YyoxhNWwBG3upVuAGL0XbaJTrRId_ZVktZDDfT4
-    short-id: a1b2c3d4e5f6
+    public-key: SWC2DB9isx_I970FiPmw-NO-SGlt-2NfGoTadJ-v-TU
+    short-id: db
     support-x25519mlkem768: true
-  client-fingerprint: chrome
-  network: tcp
-  name: 荷兰05-731ms-21Mbps-机房-纯净度100.0
-- server: 85.234.66.107
-  port: 443
-  type: vless
-  uuid: 109bf263-84ae-4383-a535-9aa3afc41fea
-  udp: true
-  tls: true
-  flow: xtls-rprx-vision
-  servername: app.mdmmedia.net
-  client-fingerprint: firefox
-  network: tcp
-  name: 葡萄牙01-1229ms-25Mbps-机房-纯净度99.9
-- server: 179.253.95.183
-  port: 2053
-  type: vless
-  uuid: d78cfeb8-5286-4d0e-8fa8-96c0bd173a24
-  udp: true
-  tls: true
-  servername: streamlive.portal-guard.com
   client-fingerprint: chrome
   network: xhttp
   xhttp-opts:
-    path: /assets/stream-7e92c4/
-    host: streamlive.portal-guard.com
+    path: /e@SoonTeam
+    host: www.speedtest.net
     mode: auto
-  name: 波兰01-724ms-21Mbps-机房-纯净度100.0
+    x-padding-bytes: 100-1000
+  name: 美国01-388ms-7Mbps-机房-纯净度100.0
 - name: RO_6-2.1MB-s
   port: 9002
   server: 193.176.84.23
@@ -276,72 +169,6 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: NL_3-748KB-s
-  port: 9002
-  server: 84.17.47.150
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: NL_4-1.7MB-s
-  port: 9002
-  server: 84.17.47.148
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- server: 194.195.95.247
-  port: 24527
-  type: vless
-  uuid: 5ab66aba-6f8a-44d7-add2-f96f2f13b83d
-  udp: true
-  tls: false
-  encryption: mlkem768x25519plus.native.0rtt.lU6SmxQZTw39Bp8Laj64S57IaSBr_PUNyYQ7ZBmh518
-  network: tcp
-  name: 拉脱维亚01-723ms-19Mbps-机房-纯净度100.0
-- name: RO_5-733KB-s
-  port: 9002
-  server: 193.176.84.31
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- server: 41.73.0.100
-  port: 30002
-  type: vless
-  uuid: 593e6509-248a-4d3f-920d-a6bdd4392578
-  udp: true
-  tls: true
-  flow: xtls-rprx-vision
-  servername: www.microsoft.com
-  reality-opts:
-    public-key: Ytkb0JZAlJT4zYZIuxxvrw2dRNxFZlCXMsJtDaIHAzk
-    short-id: aa54ec35c3f0edd3
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
-  network: tcp
-  name: NG01-1410ms-10Mbps-住宅-纯净度99.2
-- name: RO_8-556KB-s
-  port: 9002
-  server: 193.176.84.32
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: US_1-2.1MB-s
-  port: 9002
-  server: 138.199.35.198
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: NL_6-1.2MB-s
-  port: 9002
-  server: 84.17.47.146
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
 - name: RO_9-1.5MB-s
   port: 9002
   server: 193.176.84.39
@@ -349,44 +176,73 @@ proxies:
   tls: true
   type: http
   udp: true
-- server: 129.225.187.42
-  port: 20000
+- name: RO_8-556KB-s
+  port: 9002
+  server: 193.176.84.32
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- server: uk.soonteam.online
+  port: 443
   type: vless
-  uuid: 094fc5a0-dfbd-4327-917e-3d0b50efb662
+  uuid: 84bee45a-6ccc-446b-8bf1-65cbc04bbe77
   udp: true
   tls: true
-  servername: www.intel.com
+  servername: mongodb.com
   reality-opts:
-    public-key: IzT_axTKdLtbaqO-iOImSqw2y0TWb_fC-WaDCyzSVG8
-    short-id: 37a9409c
+    public-key: sXkN3GZh4w2kdsiTrskKEqvZw-CfSIv8M6XHKBzbYj8
+    short-id: 3c139a393c813a
     support-x25519mlkem768: true
   client-fingerprint: chrome
-  network: tcp
-  name: 日本01-810ms-16Mbps-机房-纯净度100.0
-- server: 178.83.209.97
-  port: 52014
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
-  network: tcp
-  name: 瑞士01-706ms-28Mbps-机房-纯净度90.6
+  network: xhttp
+  xhttp-opts:
+    path: /e@SoonTeam
+    host: www.speedtest.net
+    mode: auto
+    x-padding-bytes: 100-1000
+  name: 英国02-1221ms-15Mbps-机房-纯净度100.0
 - name: PT_1-2.2MB-s
   port: 443
   server: 149.22.86.14
   skip-cert-verify: true
   tls: true
   type: http
+- name: RO_5-733KB-s
+  port: 9002
+  server: 193.176.84.31
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- server: 85.190.233.247
+  port: 443
+  type: vless
+  uuid: 84bee45a-6ccc-446b-8bf1-65cbc04bbe77
+  udp: true
+  tls: true
+  servername: mongodb.com
+  reality-opts:
+    public-key: sXkN3GZh4w2kdsiTrskKEqvZw-CfSIv8M6XHKBzbYj8
+    short-id: 3c139a393c813a
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /e@SoonTeam
+    host: www.speedtest.net
+    mode: auto
+  name: 英国03-1275ms-17Mbps-机房-纯净度100.0
 - name: RO_3-2.0MB-s
   port: 9002
   server: 193.176.84.25
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: RO_7-1.2MB-s
+  port: 9002
+  server: 193.176.84.27
   skip-cert-verify: true
   tls: true
   type: http
@@ -395,41 +251,30 @@ proxy-groups:
 - name: 🚀 免费节点自动选择
   type: url-test
   proxies: &id001
-  - 荷兰03-648ms-137Mbps-机房-纯净度99.6
-  - 荷兰07-343ms-30Mbps-机房-纯净度100.0
-  - 瑞典01-677ms-22Mbps-机房-纯净度99.8
-  - 波兰02-632ms-19Mbps-机房-纯净度100.0
-  - 荷兰06-890ms-31Mbps-住宅-纯净度100.0
-  - NL_7-860KB-s
-  - 波兰05-946ms-27Mbps-机房-纯净度100.0
-  - 英国01-505ms-21Mbps-机房-纯净度100.0
+  - 罗马尼亚01-1222ms-15Mbps-机房-纯净度100.0
   - NL_1-1.1MB-s
-  - 波兰04-728ms-21Mbps-机房-纯净度100.0
-  - 芬兰01-990ms-23Mbps-机房-纯净度100.0
-  - 爱沙尼亚01-922ms-19Mbps-机房-纯净度100.0
-  - 瑞典02-1155ms-4Mbps-机房-纯净度100.0
-  - 德国03-638ms-23Mbps-机房-纯净度未知
+  - NL_7-860KB-s
+  - NL_3-748KB-s
+  - 波兰01-708ms-30Mbps-机房-纯净度100.0
+  - NL_6-1.2MB-s
+  - 瑞典03-881ms-17Mbps-机房-纯净度99.8
   - RO_4-1.4MB-s
+  - NL_4-1.7MB-s
   - RO_2-661KB-s
-  - RO_7-1.2MB-s
-  - 荷兰05-731ms-21Mbps-机房-纯净度100.0
-  - 葡萄牙01-1229ms-25Mbps-机房-纯净度99.9
-  - 波兰01-724ms-21Mbps-机房-纯净度100.0
+  - AM01-1110ms-13Mbps-住宅-纯净度99.9
+  - US_1-2.1MB-s
+  - 瑞典01-701ms-23Mbps-机房-纯净度100.0
+  - 美国01-388ms-7Mbps-机房-纯净度100.0
   - RO_6-2.1MB-s
   - RO_1-687KB-s
-  - NL_3-748KB-s
-  - NL_4-1.7MB-s
-  - 拉脱维亚01-723ms-19Mbps-机房-纯净度100.0
-  - RO_5-733KB-s
-  - NG01-1410ms-10Mbps-住宅-纯净度99.2
-  - RO_8-556KB-s
-  - US_1-2.1MB-s
-  - NL_6-1.2MB-s
   - RO_9-1.5MB-s
-  - 日本01-810ms-16Mbps-机房-纯净度100.0
-  - 瑞士01-706ms-28Mbps-机房-纯净度90.6
+  - RO_8-556KB-s
+  - 英国02-1221ms-15Mbps-机房-纯净度100.0
   - PT_1-2.2MB-s
+  - RO_5-733KB-s
+  - 英国03-1275ms-17Mbps-机房-纯净度100.0
   - RO_3-2.0MB-s
+  - RO_7-1.2MB-s
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
