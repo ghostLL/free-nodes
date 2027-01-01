@@ -1,59 +1,7 @@
 # 免费节点汇总 (自动收集+连通性测试, 每天更新)
-# 更新时间: 2026-12-31T10:30:45+08:00
-# 测试方式: mihomo-egress-cn; 连通 24/137, 保留 24 个
+# 更新时间: 2027-01-01T10:30:44+08:00
+# 测试方式: mihomo-egress-cn; 连通 19/137, 保留 19 个
 proxies:
-- name: NL_7-860KB-s
-  port: 9002
-  server: 84.17.47.149
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- server: 91.92.49.181
-  port: 443
-  type: vless
-  uuid: a4256f93-bffe-43e0-81ee-58139264e67f
-  udp: true
-  tls: true
-  flow: xtls-rprx-vision
-  servername: pola.amanservice.online
-  reality-opts:
-    public-key: wV34mOD0QbO8o6bDTAcql6PFUWFM9TE4n3GXf9lBHD0
-    short-id: ''
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
-  network: tcp
-  name: 波兰01-767ms-20Mbps-机房-纯净度98.8
-- server: 57.128.159.177
-  port: 443
-  type: vless
-  uuid: 0574bf4a-8d71-4eb0-898c-e0505d2bcd06
-  udp: true
-  tls: true
-  flow: xtls-rprx-vision
-  servername: www.cloudflare.com
-  reality-opts:
-    public-key: ZxEUAHeyhwAY6Pd_mYrDmXvLLpIWYrDreKMRoEa6A3k
-    short-id: 91caff7495c0
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
-  network: tcp
-  name: 英国01-593ms-232Mbps-机房-纯净度100.0
-- server: pola.amanservice.online
-  port: 443
-  type: vless
-  uuid: a4256f93-bffe-43e0-81ee-58139264e67f
-  udp: true
-  tls: true
-  flow: xtls-rprx-vision
-  servername: pola.amanservice.online
-  reality-opts:
-    public-key: wV34mOD0QbO8o6bDTAcql6PFUWFM9TE4n3GXf9lBHD0
-    short-id: ''
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
-  network: tcp
-  name: 波兰02-782ms-31Mbps-机房-纯净度98.8
 - name: NL_4-1.7MB-s
   port: 9002
   server: 84.17.47.148
@@ -61,27 +9,6 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: NL_6-1.2MB-s
-  port: 9002
-  server: 84.17.47.146
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- server: 31.77.30.239
-  port: 8443
-  type: vless
-  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-  udp: true
-  tls: true
-  servername: ee1.relayhub.icu
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /connect
-    host: ee1.relayhub.icu
-    mode: packet-up
-  name: 爱沙尼亚01-811ms-17Mbps-机房-纯净度100.0
 - name: NL_3-748KB-s
   port: 9002
   server: 84.17.47.150
@@ -89,30 +16,9 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: RO_3-2.0MB-s
+- name: NL_7-860KB-s
   port: 9002
-  server: 193.176.84.25
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- server: 31.77.248.237
-  port: 8443
-  type: vless
-  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-  udp: true
-  tls: true
-  servername: fi1.relaysurf.icu
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /connect
-    host: fi1.relaysurf.icu
-    mode: packet-up
-  name: 芬兰02-645ms-21Mbps-机房-纯净度100.0
-- name: US_1-2.1MB-s
-  port: 9002
-  server: 138.199.35.198
+  server: 84.17.47.149
   skip-cert-verify: true
   tls: true
   type: http
@@ -120,13 +26,6 @@ proxies:
 - name: NL_1-1.1MB-s
   port: 9002
   server: 84.17.47.125
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: RO_1-687KB-s
-  port: 9002
-  server: 193.176.84.35
   skip-cert-verify: true
   tls: true
   type: http
@@ -145,6 +44,27 @@ proxies:
   tls: true
   type: http
   udp: true
+- name: RO_1-687KB-s
+  port: 9002
+  server: 193.176.84.35
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: US_1-2.1MB-s
+  port: 9002
+  server: 138.199.35.198
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: RO_2-661KB-s
+  port: 9002
+  server: 193.176.84.17
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - port: 443
   server: 3.224.225.34
   skip-cert-verify: true
@@ -152,6 +72,20 @@ proxies:
   type: http
   udp: true
   name: 美国01-422ms-650Mbps-机房-纯净度未知
+- name: RO_7-1.2MB-s
+  port: 9002
+  server: 193.176.84.27
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: RO_5-733KB-s
+  port: 9002
+  server: 193.176.84.31
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - name: RO_8-556KB-s
   port: 9002
   server: 193.176.84.32
@@ -166,9 +100,49 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: RO_5-733KB-s
+- name: RO_3-2.0MB-s
   port: 9002
-  server: 193.176.84.31
+  server: 193.176.84.25
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- server: pnldir.connectads.ir
+  port: 2089
+  type: vless
+  uuid: 37d5517c-c793-4d5b-a0d4-52b7f0fc3d56
+  udp: true
+  tls: true
+  servername: www.apple.com
+  reality-opts:
+    public-key: W0A9iauLYjm7HQDPBG0HyAkWIZ45vZiSMKbkOhwr5xQ
+    short-id: f6a7b8c9
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: tcp
+  name: 波兰04-694ms-30Mbps-机房-纯净度98.8
+- server: uk.soonteam.online
+  port: 443
+  type: vless
+  uuid: 84bee45a-6ccc-446b-8bf1-65cbc04bbe77
+  udp: true
+  tls: true
+  servername: mongodb.com
+  reality-opts:
+    public-key: sXkN3GZh4w2kdsiTrskKEqvZw-CfSIv8M6XHKBzbYj8
+    short-id: 3c139a393c813a
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /e@SoonTeam
+    host: www.speedtest.net
+    mode: auto
+    x-padding-bytes: 100-1000
+  name: 英国03-1268ms-13Mbps-机房-纯净度100.0
+- name: NL_6-1.2MB-s
+  port: 9002
+  server: 84.17.47.146
   skip-cert-verify: true
   tls: true
   type: http
@@ -191,83 +165,29 @@ proxies:
     host: www.speedtest.net
     mode: auto
   name: 英国02-1278ms-23Mbps-机房-纯净度100.0
-- name: RO_2-661KB-s
-  port: 9002
-  server: 193.176.84.17
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- server: uk.soonteam.online
-  port: 443
-  type: vless
-  uuid: 84bee45a-6ccc-446b-8bf1-65cbc04bbe77
-  udp: true
-  tls: true
-  servername: mongodb.com
-  reality-opts:
-    public-key: sXkN3GZh4w2kdsiTrskKEqvZw-CfSIv8M6XHKBzbYj8
-    short-id: 3c139a393c813a
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /e@SoonTeam
-    host: www.speedtest.net
-    mode: auto
-    x-padding-bytes: 100-1000
-  name: 英国03-1268ms-13Mbps-机房-纯净度100.0
-- server: 95.181.173.109
-  port: 443
-  type: vless
-  uuid: 9a0080f8-1ee8-4dac-2cbd-7e9e0441a5bd
-  tls: true
-  reality-opts:
-    public-key: OoZvP3VRjc4o8yxMoFszHNQ9nc5g6cjPmUSDAPcIZn4
-    short-id: 32393ff7e17c071e
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /manifest/app
-    host: cloudflare.com
-  udp: true
-  name: 美国02-426ms-24Mbps-机房-纯净度100.0
-- name: RO_7-1.2MB-s
-  port: 9002
-  server: 193.176.84.27
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
 proxy-groups:
 - name: 🚀 免费节点自动选择
   type: url-test
   proxies: &id001
-  - NL_7-860KB-s
-  - 波兰01-767ms-20Mbps-机房-纯净度98.8
-  - 英国01-593ms-232Mbps-机房-纯净度100.0
-  - 波兰02-782ms-31Mbps-机房-纯净度98.8
   - NL_4-1.7MB-s
-  - NL_6-1.2MB-s
-  - 爱沙尼亚01-811ms-17Mbps-机房-纯净度100.0
   - NL_3-748KB-s
-  - RO_3-2.0MB-s
-  - 芬兰02-645ms-21Mbps-机房-纯净度100.0
-  - US_1-2.1MB-s
+  - NL_7-860KB-s
   - NL_1-1.1MB-s
-  - RO_1-687KB-s
   - RO_6-2.1MB-s
   - RO_4-1.4MB-s
+  - RO_1-687KB-s
+  - US_1-2.1MB-s
+  - RO_2-661KB-s
   - 美国01-422ms-650Mbps-机房-纯净度未知
+  - RO_7-1.2MB-s
+  - RO_5-733KB-s
   - RO_8-556KB-s
   - RO_9-1.5MB-s
-  - RO_5-733KB-s
-  - 英国02-1278ms-23Mbps-机房-纯净度100.0
-  - RO_2-661KB-s
+  - RO_3-2.0MB-s
+  - 波兰04-694ms-30Mbps-机房-纯净度98.8
   - 英国03-1268ms-13Mbps-机房-纯净度100.0
-  - 美国02-426ms-24Mbps-机房-纯净度100.0
-  - RO_7-1.2MB-s
+  - NL_6-1.2MB-s
+  - 英国02-1278ms-23Mbps-机房-纯净度100.0
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
