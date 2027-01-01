@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T02:30:44+00:00",
+  "updated_at": "2027-01-01T03:30:44+00:00",
   "date": "20270101",
   "test_method": "mihomo-egress-cn",
   "tested_from": "eurekaserver (China)",
@@ -12,14 +12,14 @@
   },
   "fetched_total": 15,
   "deduped": 137,
-  "reachable": 19,
+  "reachable": 20,
   "tcp_reachable": 82,
-  "egress_reachable": 19,
-  "kept": 19,
+  "egress_reachable": 20,
+  "kept": 20,
   "skipped_unsupported_proto": 1,
-  "fastest_ms": 751,
+  "fastest_ms": 724,
   "by_proto": {
-    "http": 16,
+    "http": 17,
     "vless": 3
   }
 }
