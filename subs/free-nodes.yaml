@@ -1,6 +1,6 @@
 # 免费节点汇总 (自动收集+连通性测试, 每天更新)
-# 更新时间: 2027-01-01T11:30:44+08:00
-# 测试方式: mihomo-egress-cn; 连通 20/137, 保留 20 个
+# 更新时间: 2027-01-02T10:30:40+08:00
+# 测试方式: mihomo-egress-cn; 连通 26/131, 保留 26 个
 proxies:
 - name: NL_4-1.7MB-s
   port: 9002
@@ -9,41 +9,90 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: NL_1-1.1MB-s
-  port: 9002
-  server: 84.17.47.125
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: RO_4-1.4MB-s
-  port: 9002
-  server: 193.176.84.20
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- server: pnldir.connectads.ir
-  port: 2089
+- server: 178.251.204.22
+  port: 8443
   type: vless
-  uuid: 37d5517c-c793-4d5b-a0d4-52b7f0fc3d56
+  uuid: d685033d-1bc9-443a-ba10-e4b1ce9c3bd0
   udp: true
   tls: true
-  servername: www.apple.com
+  servername: i.s-microsoft.com
   reality-opts:
-    public-key: W0A9iauLYjm7HQDPBG0HyAkWIZ45vZiSMKbkOhwr5xQ
-    short-id: f6a7b8c9
+    public-key: qTD5n8GkCYcA1bk4iUfstQvpIQKmfkGQB5o5Aq5RDD4
+    short-id: a301b593
     support-x25519mlkem768: true
   client-fingerprint: chrome
   network: tcp
-  name: 波兰04-694ms-30Mbps-机房-纯净度98.8
-- name: RO_7-1.2MB-s
+  name: 瑞士02-677ms-5Mbps-机房-纯净度100.0
+- server: speedtest.velaroorts.ir
+  port: 443
+  type: vless
+  uuid: 91354a25-a7d5-4e9e-a8b1-7dcefe17d148
+  tls: true
+  alpn:
+  - h2
+  servername: speedtest.velaroorts.ir
+  client-fingerprint: firefox
+  network: xhttp
+  xhttp-opts:
+    path: /tulip
+    host: speedtest.velaroorts.ir
+    mode: stream-one
+    no-grpc-header: true
+    x-padding-bytes: 100-1000
+  udp: true
+  name: 荷兰03-919ms-28Mbps-住宅-纯净度100.0
+- server: 95.85.253.199
+  port: 443
+  type: vless
+  uuid: 180f01b2-629a-475b-ac36-080e0155b44a
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: lt.recloud.top
+  reality-opts:
+    public-key: zli_pfX8mw7Eiu2w7EjQ8IYQ1oVcTWxPZRmGJ_Fhals
+    short-id: 295cbd241c
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: tcp
+  name: 波兰04-657ms-27Mbps-机房-纯净度100.0
+- name: NL_6-1.2MB-s
   port: 9002
-  server: 193.176.84.27
+  server: 84.17.47.146
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
+- server: 82.24.145.119
+  port: 443
+  type: vless
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: 8cc3e3t.us14.garnetvale.icu
+  reality-opts:
+    public-key: 7rABrs8l4TeQlyUefECf3FZ4nj4qoTIM8lsgKQ6UpjI
+    short-id: 0fce982486ad9e62
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: tcp
+  name: 美国01-1351ms-18Mbps-机房-纯净度100.0
+- server: 87.86.210.7
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: tcp
+  name: 德国01-579ms-436Mbps-未知-纯净度100.0
 - name: RO_5-733KB-s
   port: 9002
   server: 193.176.84.31
@@ -51,9 +100,44 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: NL_7-860KB-s
+- server: 74.211.99.85
+  port: 443
+  type: vless
+  uuid: 60bb6548-6b27-43ce-b6ba-131221aa95b0
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: www.bing.com
+  reality-opts:
+    public-key: HxgkAHzOHj-nU1ulyKK_v-jR315Xsn__ClJyZ9drfSA
+    short-id: f10682e2426ffd8b
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: tcp
+  name: 美国02-411ms-21Mbps-机房-纯净度100.0
+- server: 31.76.30.253
+  port: 8010
+  type: vless
+  uuid: 43875cea-4940-4e9c-8362-b3858171968f
+  udp: true
+  tls: true
+  servername: fi2.detectivegame.world
+  client-fingerprint: firefox
+  network: xhttp
+  xhttp-opts:
+    path: /xh
+    host: fi2.detectivegame.world
+    mode: auto
+  name: 芬兰01-763ms-25Mbps-机房-纯净度100.0
+- name: PT_1-2.2MB-s
+  port: 443
+  server: 149.22.86.14
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: US_1-2.1MB-s
   port: 9002
-  server: 84.17.47.149
+  server: 138.199.35.198
   skip-cert-verify: true
   tls: true
   type: http
@@ -65,58 +149,9 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: NL_6-1.2MB-s
+- name: NL_1-1.1MB-s
   port: 9002
-  server: 84.17.47.146
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: RO_2-661KB-s
-  port: 9002
-  server: 193.176.84.17
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: RO_1-687KB-s
-  port: 9002
-  server: 193.176.84.35
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- port: 443
-  server: 3.224.225.34
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  name: 美国01-422ms-650Mbps-机房-纯净度未知
-- name: RO_9-1.5MB-s
-  port: 9002
-  server: 193.176.84.39
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: US_1-2.1MB-s
-  port: 9002
-  server: 138.199.35.198
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: RO_3-2.0MB-s
-  port: 9002
-  server: 193.176.84.25
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: NL_3-748KB-s
-  port: 9002
-  server: 84.17.47.150
+  server: 84.17.47.125
   skip-cert-verify: true
   tls: true
   type: http
@@ -128,22 +163,58 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: PT_1-2.2MB-s
-  port: 443
-  server: 149.22.86.14
+- name: RO_7-1.2MB-s
+  port: 9002
+  server: 193.176.84.27
   skip-cert-verify: true
   tls: true
   type: http
-- server: uk.soonteam.online
+  udp: true
+- name: RO_1-687KB-s
+  port: 9002
+  server: 193.176.84.35
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: NL_3-748KB-s
+  port: 9002
+  server: 84.17.47.150
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: RO_3-2.0MB-s
+  port: 9002
+  server: 193.176.84.25
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: RO_2-661KB-s
+  port: 9002
+  server: 193.176.84.17
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: NL_7-860KB-s
+  port: 9002
+  server: 84.17.47.149
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- server: 13.140.45.75
   port: 443
   type: vless
-  uuid: 84bee45a-6ccc-446b-8bf1-65cbc04bbe77
+  uuid: 73c92711-93a4-42cc-8407-a294ca4e4aaf
   udp: true
   tls: true
   servername: mongodb.com
   reality-opts:
-    public-key: sXkN3GZh4w2kdsiTrskKEqvZw-CfSIv8M6XHKBzbYj8
-    short-id: 3c139a393c813a
+    public-key: SWC2DB9isx_I970FiPmw-NO-SGlt-2NfGoTadJ-v-TU
+    short-id: db
     support-x25519mlkem768: true
   client-fingerprint: chrome
   network: xhttp
@@ -151,50 +222,84 @@ proxies:
     path: /e@SoonTeam
     host: www.speedtest.net
     mode: auto
-    x-padding-bytes: 100-1000
-  name: 英国03-1268ms-13Mbps-机房-纯净度100.0
-- server: 85.190.233.247
+  name: 美国03-827ms-9Mbps-机房-纯净度100.0
+- name: RO_4-1.4MB-s
+  port: 9002
+  server: 193.176.84.20
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- client-fingerprint: firefox
+  network: ws
+  port: 443
+  server: 82.148.239.211
+  servername: de10-ru.node.aleque-cdn.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: bbc9327b-666a-42c2-b6df-0e41f4ca2322
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/57.0.2987.133 Safari/537.36
+    path: /entry/aleque/de10
+  xudp: true
+  name: 罗马尼亚01-1579ms-20Mbps-机房-纯净度99.6
+- name: RO_9-1.5MB-s
+  port: 9002
+  server: 193.176.84.39
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- server: 82.41.162.99
   port: 443
   type: vless
-  uuid: 84bee45a-6ccc-446b-8bf1-65cbc04bbe77
+  uuid: 8bb9eb74-b75c-42a5-8679-eec47e8169ec
   udp: true
   tls: true
-  servername: mongodb.com
+  servername: 19636dx.pl15.hollins.pics
   reality-opts:
-    public-key: sXkN3GZh4w2kdsiTrskKEqvZw-CfSIv8M6XHKBzbYj8
-    short-id: 3c139a393c813a
+    public-key: ildGPZpxpu1jNk2WeZS5_pOU_z5UkiaxIXEO7GdpazM
+    short-id: 466cbc3ae8aac71c
     support-x25519mlkem768: true
   client-fingerprint: chrome
   network: xhttp
   xhttp-opts:
-    path: /e@SoonTeam
-    host: www.speedtest.net
-    mode: auto
-  name: 英国02-1278ms-23Mbps-机房-纯净度100.0
+    path: /b8781628721c
+    host: 19636dx.pl15.hollins.pics
+  name: 波兰02-821ms-5Mbps-机房-纯净度99.6
 proxy-groups:
 - name: 🚀 免费节点自动选择
   type: url-test
   proxies: &id001
   - NL_4-1.7MB-s
-  - NL_1-1.1MB-s
-  - RO_4-1.4MB-s
-  - 波兰04-694ms-30Mbps-机房-纯净度98.8
-  - RO_7-1.2MB-s
-  - RO_5-733KB-s
-  - NL_7-860KB-s
-  - RO_6-2.1MB-s
+  - 瑞士02-677ms-5Mbps-机房-纯净度100.0
+  - 荷兰03-919ms-28Mbps-住宅-纯净度100.0
+  - 波兰04-657ms-27Mbps-机房-纯净度100.0
   - NL_6-1.2MB-s
-  - RO_2-661KB-s
-  - RO_1-687KB-s
-  - 美国01-422ms-650Mbps-机房-纯净度未知
-  - RO_9-1.5MB-s
-  - US_1-2.1MB-s
-  - RO_3-2.0MB-s
-  - NL_3-748KB-s
-  - RO_8-556KB-s
+  - 美国01-1351ms-18Mbps-机房-纯净度100.0
+  - 德国01-579ms-436Mbps-未知-纯净度100.0
+  - RO_5-733KB-s
+  - 美国02-411ms-21Mbps-机房-纯净度100.0
+  - 芬兰01-763ms-25Mbps-机房-纯净度100.0
   - PT_1-2.2MB-s
-  - 英国03-1268ms-13Mbps-机房-纯净度100.0
-  - 英国02-1278ms-23Mbps-机房-纯净度100.0
+  - US_1-2.1MB-s
+  - RO_6-2.1MB-s
+  - NL_1-1.1MB-s
+  - RO_8-556KB-s
+  - RO_7-1.2MB-s
+  - RO_1-687KB-s
+  - NL_3-748KB-s
+  - RO_3-2.0MB-s
+  - RO_2-661KB-s
+  - NL_7-860KB-s
+  - 美国03-827ms-9Mbps-机房-纯净度100.0
+  - RO_4-1.4MB-s
+  - 罗马尼亚01-1579ms-20Mbps-机房-纯净度99.6
+  - RO_9-1.5MB-s
+  - 波兰02-821ms-5Mbps-机房-纯净度99.6
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
